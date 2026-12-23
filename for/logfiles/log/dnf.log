@@ -1,0 +1,1670 @@
+2026-06-11T18:13:32+0200 INFO --- logging initialized ---
+2026-06-11T18:13:32+0200 DDEBUG timer: config: 5 ms
+2026-06-11T18:13:33+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-11T18:13:33+0200 INFO Updating Subscription Management repositories.
+2026-06-11T18:13:33+0200 INFO Unable to read consumer identity
+2026-06-11T18:13:33+0200 INFO 
+This system is not registered with an entitlement server. You can use subscription-manager to register.
+
+2026-06-11T18:13:33+0200 DEBUG DNF version: 4.10.0
+2026-06-11T18:13:33+0200 DDEBUG Command: dnf makecache --timer 
+2026-06-11T18:13:33+0200 DDEBUG Installroot: /
+2026-06-11T18:13:33+0200 DDEBUG Releasever: 9
+2026-06-11T18:13:33+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-11T18:13:33+0200 DDEBUG Base command: makecache
+2026-06-11T18:13:33+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-06-11T18:13:33+0200 DEBUG Making cache files for all metadata files.
+2026-06-11T18:13:33+0200 WARNING Failed determining last makecache time.
+2026-06-11T18:13:33+0200 INFO There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-06-11T18:13:33+0200 DDEBUG Cleaning up.
+2026-06-11T21:39:27+0200 INFO --- logging initialized ---
+2026-06-11T21:39:27+0200 DDEBUG timer: config: 7 ms
+2026-06-11T21:39:28+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-11T21:39:28+0200 INFO Updating Subscription Management repositories.
+2026-06-11T21:39:28+0200 INFO Unable to read consumer identity
+2026-06-11T21:39:28+0200 INFO 
+This system is not registered with an entitlement server. You can use subscription-manager to register.
+
+2026-06-11T21:39:28+0200 DEBUG YUM version: 4.10.0
+2026-06-11T21:39:28+0200 DDEBUG Command: yum repolist 
+2026-06-11T21:39:28+0200 DDEBUG Installroot: /
+2026-06-11T21:39:28+0200 DDEBUG Releasever: 9
+2026-06-11T21:39:28+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-11T21:39:28+0200 DDEBUG Base command: repolist
+2026-06-11T21:39:28+0200 DDEBUG Extra commands: ['repolist']
+2026-06-11T21:39:28+0200 WARNING No repositories available
+2026-06-11T21:39:28+0200 DDEBUG Cleaning up.
+2026-06-11T21:42:16+0200 INFO --- logging initialized ---
+2026-06-11T21:42:16+0200 DDEBUG timer: config: 14 ms
+2026-06-11T21:42:16+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-11T21:42:16+0200 INFO Updating Subscription Management repositories.
+2026-06-11T21:42:20+0200 DEBUG YUM version: 4.10.0
+2026-06-11T21:42:20+0200 DDEBUG Command: yum repolist 
+2026-06-11T21:42:20+0200 DDEBUG Installroot: /
+2026-06-11T21:42:20+0200 DDEBUG Releasever: 9
+2026-06-11T21:42:20+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-11T21:42:20+0200 DDEBUG Base command: repolist
+2026-06-11T21:42:20+0200 DDEBUG Extra commands: ['repolist']
+2026-06-11T21:42:21+0200 DDEBUG Cleaning up.
+2026-06-11T21:44:36+0200 INFO --- logging initialized ---
+2026-06-11T21:44:36+0200 DDEBUG timer: config: 7 ms
+2026-06-11T21:44:36+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-11T21:44:36+0200 INFO Updating Subscription Management repositories.
+2026-06-11T21:44:40+0200 DEBUG YUM version: 4.10.0
+2026-06-11T21:44:40+0200 DDEBUG Command: yum repolist 
+2026-06-11T21:44:40+0200 DDEBUG Installroot: /
+2026-06-11T21:44:40+0200 DDEBUG Releasever: 9
+2026-06-11T21:44:40+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-11T21:44:40+0200 DDEBUG Base command: repolist
+2026-06-11T21:44:40+0200 DDEBUG Extra commands: ['repolist']
+2026-06-11T21:44:41+0200 DDEBUG Cleaning up.
+2026-06-11T21:44:51+0200 INFO --- logging initialized ---
+2026-06-11T21:44:51+0200 DDEBUG timer: config: 7 ms
+2026-06-11T21:44:52+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-11T21:44:52+0200 INFO Updating Subscription Management repositories.
+2026-06-11T21:44:55+0200 DEBUG DNF version: 4.10.0
+2026-06-11T21:44:55+0200 DDEBUG Command: dnf search ansible 
+2026-06-11T21:44:55+0200 DDEBUG Installroot: /
+2026-06-11T21:44:55+0200 DDEBUG Releasever: 9
+2026-06-11T21:44:55+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-11T21:44:55+0200 DDEBUG Base command: search
+2026-06-11T21:44:55+0200 DDEBUG Extra commands: ['search', 'ansible']
+2026-06-11T21:44:56+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-06-11T21:44:56+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-baseos-rpms
+2026-06-11T21:45:35+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Thu 11 Jun 2026 01:50:26 PM EET.
+2026-06-11T21:45:35+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-appstream-rpms
+2026-06-11T21:47:04+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Thu 11 Jun 2026 01:58:57 PM EET.
+2026-06-11T21:47:04+0200 DEBUG repo: downloading from remote: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-06-11T21:47:10+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Thu 11 Jun 2026 03:06:29 AM EET.
+2026-06-11T21:47:10+0200 INFO Last metadata expiration check: 0:00:01 ago on Thu 11 Jun 2026 09:47:06 PM EET.
+2026-06-11T21:47:18+0200 DDEBUG timer: sack setup: 141692 ms
+2026-06-11T21:47:18+0200 DEBUG Completion plugin: Generating completion cache...
+2026-06-11T21:47:20+0200 DEBUG Searching Packages: 
+2026-06-11T21:47:20+0200 DDEBUG Cleaning up.
+2026-06-11T22:17:55+0200 INFO --- logging initialized ---
+2026-06-11T22:17:55+0200 DDEBUG timer: config: 9 ms
+2026-06-11T22:17:56+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-11T22:17:56+0200 INFO Updating Subscription Management repositories.
+2026-06-11T22:18:00+0200 DEBUG DNF version: 4.10.0
+2026-06-11T22:18:00+0200 DDEBUG Command: -c install ansible-nav -d 0 -q -C --assumeno --nogpgcheck 
+2026-06-11T22:18:00+0200 DDEBUG Installroot: /
+2026-06-11T22:18:00+0200 DDEBUG Releasever: 9
+2026-06-11T22:18:00+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-11T22:18:00+0200 DDEBUG Base command: install
+2026-06-11T22:18:00+0200 DDEBUG Extra commands: ['install', 'ansible-nav', '-d', '0', '-q', '-C', '--assumeno', '--nogpgcheck']
+2026-06-11T22:18:00+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-06-11T22:18:01+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-baseos-rpms
+2026-06-11T22:18:01+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Thu 11 Jun 2026 01:50:26 PM EET.
+2026-06-11T22:18:01+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-appstream-rpms
+2026-06-11T22:18:02+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Thu 11 Jun 2026 01:58:57 PM EET.
+2026-06-11T22:18:02+0200 DEBUG repo: using cache for: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-06-11T22:18:02+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Thu 11 Jun 2026 03:06:29 AM EET.
+2026-06-11T22:18:02+0200 INFO Last metadata expiration check: 0:30:56 ago on Thu 11 Jun 2026 09:47:06 PM EET.
+2026-06-11T22:18:03+0200 DDEBUG timer: sack setup: 3058 ms
+2026-06-11T22:18:04+0200 INFO --- logging initialized ---
+2026-06-11T22:18:04+0200 DDEBUG timer: config: 4 ms
+2026-06-11T22:18:05+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-11T22:18:05+0200 INFO Updating Subscription Management repositories.
+2026-06-11T22:18:09+0200 DEBUG DNF version: 4.10.0
+2026-06-11T22:18:09+0200 DDEBUG Command: dnf install ansible-navigator 
+2026-06-11T22:18:09+0200 DDEBUG Installroot: /
+2026-06-11T22:18:09+0200 DDEBUG Releasever: 9
+2026-06-11T22:18:09+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-11T22:18:09+0200 DDEBUG Base command: install
+2026-06-11T22:18:09+0200 DDEBUG Extra commands: ['install', 'ansible-navigator']
+2026-06-11T22:18:09+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-06-11T22:18:10+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-baseos-rpms
+2026-06-11T22:18:10+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Thu 11 Jun 2026 01:50:26 PM EET.
+2026-06-11T22:18:10+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-appstream-rpms
+2026-06-11T22:18:11+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Thu 11 Jun 2026 01:58:57 PM EET.
+2026-06-11T22:18:11+0200 DEBUG repo: using cache for: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-06-11T22:18:11+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Thu 11 Jun 2026 03:06:29 AM EET.
+2026-06-11T22:18:11+0200 INFO Last metadata expiration check: 0:31:05 ago on Thu 11 Jun 2026 09:47:06 PM EET.
+2026-06-11T22:18:12+0200 DDEBUG timer: sack setup: 2954 ms
+2026-06-11T22:18:12+0200 DEBUG --> Starting dependency resolution
+2026-06-11T22:18:13+0200 DEBUG ---> Package libnsl2.x86_64 2.0.0-1.el9 will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package mpdecimal.x86_64 2.5.1-3.el9 will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-pycparser.noarch 2.20-2.el9 will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-ply.noarch 3.11-2.el9 will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-pyyaml.x86_64 6.0.1-2.el9 will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12.x86_64 3.12.9-1.el9_6.2 will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-libs.x86_64 3.12.9-1.el9_6.2 will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-setuptools.noarch 68.2.2-5.el9_6 will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-pip-wheel.noarch 23.2.1-5.el9 will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package git-core.x86_64 2.52.0-1.el9 will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package sshpass.x86_64 1.09-5.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package ansible-builder.noarch 3.1.1-2.1.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package bindep.noarch 2.13.0-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-ansible-runner.noarch 2.4.2-3.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-attrs.noarch 22.2.0-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-bracex.noarch 2.4-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-daemon.noarch 3.1.2-3.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-distro.noarch 1.9.0-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-filelock.noarch 3.13.1-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-jinja2.noarch 3.1.6-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-jsonschema.noarch 4.21.1-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-jsonschema-specifications.noarch 2023.12.1-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-lockfile.noarch 1:0.12.2-3.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-markupsafe.x86_64 2.1.5-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-mypy-extensions.noarch 1.0.0-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-onigurumacffi.x86_64 1.3.0-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-packaging.noarch 23.2-2.el9 will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-parsley.noarch 1.3-4.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-pbr.noarch 6.0.0-3.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-pexpect.noarch 4.9.0-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-platformdirs.noarch 4.2.0-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-ptyprocess.noarch 0.7.0-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-referencing.noarch 0.36.2-3.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-resolvelib.noarch 1.0.1-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-rpds-py.x86_64 0.18.1-3.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-ruamel-yaml.noarch 0.18.15-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-ruamel-yaml-clib.x86_64 0.2.15-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-subprocess-tee.noarch 0.4.2-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-typing-extensions.noarch 4.15.0-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-wcmatch.noarch 8.5-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package ansible-core.noarch 1:2.16.18-1.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-black.noarch 26.3.1-1.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-cffi.x86_64 2.0.0-1.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-cryptography.x86_64 46.0.5-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-pathspec.noarch 1.0.4-1.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-pytokens.x86_64 0.4.1-1.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package yamllint.noarch 1.38.0-1.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package ansible-lint.noarch 26.4.0-1.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package ansible-navigator.noarch 26.4.0-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-ansible-compat.noarch 26.3.0-2.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG ---> Package python3.12-click.noarch 8.3.3-1.el9ap will be installed
+2026-06-11T22:18:13+0200 DEBUG --> Finished dependency resolution
+2026-06-11T22:18:13+0200 DDEBUG timer: depsolve: 897 ms
+2026-06-11T22:18:13+0200 INFO Dependencies resolved.
+2026-06-11T22:18:13+0200 INFO ==================================================================================================================================
+ Package                               Arch    Version              Repository                                               Size
+==================================================================================================================================
+Installing:
+ [1m[32mansible-navigator                    (B[m noarch  26.4.0-2.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  486 k
+Installing dependencies:
+ [1m[32mansible-builder                      (B[m noarch  3.1.1-2.1.el9ap      ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   82 k
+ [1m[32mansible-core                         (B[m noarch  1:2.16.18-1.el9ap    ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  2.5 M
+ [1m[32mansible-lint                         (B[m noarch  26.4.0-1.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  469 k
+ [1m[32mbindep                               (B[m noarch  2.13.0-2.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   65 k
+ [1m[32mgit-core                             (B[m x86_64  2.52.0-1.el9         rhel-9-for-x86_64-appstream-rpms                        5.0 M
+ [1m[32mlibnsl2                              (B[m x86_64  2.0.0-1.el9          rhel-9-for-x86_64-appstream-rpms                         33 k
+ [1m[32mmpdecimal                            (B[m x86_64  2.5.1-3.el9          rhel-9-for-x86_64-appstream-rpms                         88 k
+ [1m[32mpython3.12                           (B[m x86_64  3.12.9-1.el9_6.2     rhel-9-for-x86_64-appstream-rpms                         27 k
+ [1m[32mpython3.12-ansible-compat            (B[m noarch  26.3.0-2.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   63 k
+ [1m[32mpython3.12-ansible-runner            (B[m noarch  2.4.2-3.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  160 k
+ [1m[32mpython3.12-attrs                     (B[m noarch  22.2.0-2.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  119 k
+ [1m[32mpython3.12-black                     (B[m noarch  26.3.1-1.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  403 k
+ [1m[32mpython3.12-bracex                    (B[m noarch  2.4-2.el9ap          ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   28 k
+ [1m[32mpython3.12-cffi                      (B[m x86_64  2.0.0-1.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  303 k
+ [1m[32mpython3.12-click                     (B[m noarch  8.3.3-1.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  240 k
+ [1m[32mpython3.12-cryptography              (B[m x86_64  46.0.5-2.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  1.4 M
+ [1m[32mpython3.12-daemon                    (B[m noarch  3.1.2-3.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   43 k
+ [1m[32mpython3.12-distro                    (B[m noarch  1.9.0-2.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   42 k
+ [1m[32mpython3.12-filelock                  (B[m noarch  3.13.1-2.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   29 k
+ [1m[32mpython3.12-jinja2                    (B[m noarch  3.1.6-2.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  320 k
+ [1m[32mpython3.12-jsonschema                (B[m noarch  4.21.1-2.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  197 k
+ [1m[32mpython3.12-jsonschema-specifications (B[m noarch  2023.12.1-2.el9ap    ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   23 k
+ [1m[32mpython3.12-libs                      (B[m x86_64  3.12.9-1.el9_6.2     rhel-9-for-x86_64-appstream-rpms                        9.7 M
+ [1m[32mpython3.12-lockfile                  (B[m noarch  1:0.12.2-3.el9ap     ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   36 k
+ [1m[32mpython3.12-markupsafe                (B[m x86_64  2.1.5-2.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   29 k
+ [1m[32mpython3.12-mypy-extensions           (B[m noarch  1.0.0-2.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   15 k
+ [1m[32mpython3.12-onigurumacffi             (B[m x86_64  1.3.0-2.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   24 k
+ [1m[32mpython3.12-packaging                 (B[m noarch  23.2-2.el9           ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  130 k
+ [1m[32mpython3.12-parsley                   (B[m noarch  1.3-4.el9ap          ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  215 k
+ [1m[32mpython3.12-pathspec                  (B[m noarch  1.0.4-1.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   90 k
+ [1m[32mpython3.12-pbr                       (B[m noarch  6.0.0-3.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  159 k
+ [1m[32mpython3.12-pexpect                   (B[m noarch  4.9.0-2.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  156 k
+ [1m[32mpython3.12-pip-wheel                 (B[m noarch  23.2.1-5.el9         rhel-9-for-x86_64-appstream-rpms                        1.5 M
+ [1m[32mpython3.12-platformdirs              (B[m noarch  4.2.0-2.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   41 k
+ [1m[32mpython3.12-ply                       (B[m noarch  3.11-2.el9           rhel-9-for-x86_64-appstream-rpms                        138 k
+ [1m[32mpython3.12-ptyprocess                (B[m noarch  0.7.0-2.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   34 k
+ [1m[32mpython3.12-pycparser                 (B[m noarch  2.20-2.el9           rhel-9-for-x86_64-appstream-rpms                        159 k
+ [1m[32mpython3.12-pytokens                  (B[m x86_64  0.4.1-1.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  167 k
+ [1m[32mpython3.12-pyyaml                    (B[m x86_64  6.0.1-2.el9          rhel-9-for-x86_64-appstream-rpms                        226 k
+ [1m[32mpython3.12-referencing               (B[m noarch  0.36.2-3.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   76 k
+ [1m[32mpython3.12-resolvelib                (B[m noarch  1.0.1-2.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   37 k
+ [1m[32mpython3.12-rpds-py                   (B[m x86_64  0.18.1-3.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  309 k
+ [1m[32mpython3.12-ruamel-yaml               (B[m noarch  0.18.15-2.el9ap      ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  296 k
+ [1m[32mpython3.12-ruamel-yaml-clib          (B[m x86_64  0.2.15-2.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  141 k
+ [1m[32mpython3.12-setuptools                (B[m noarch  68.2.2-5.el9_6       rhel-9-for-x86_64-appstream-rpms                        1.6 M
+ [1m[32mpython3.12-subprocess-tee            (B[m noarch  0.4.2-2.el9ap        ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   16 k
+ [1m[32mpython3.12-typing-extensions         (B[m noarch  4.15.0-2.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  102 k
+ [1m[32mpython3.12-wcmatch                   (B[m noarch  8.5-2.el9ap          ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   96 k
+ [1m[32msshpass                              (B[m x86_64  1.09-5.el9ap         ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms   27 k
+ [1m[32myamllint                             (B[m noarch  1.38.0-1.el9ap       ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms  103 k
+
+Transaction Summary
+==================================================================================================================================
+Install  51 Packages
+
+2026-06-11T22:18:13+0200 INFO Total download size: 28 M
+2026-06-11T22:18:13+0200 INFO Installed size: 115 M
+2026-06-11T22:18:16+0200 INFO Downloading Packages:
+2026-06-11T22:18:27+0200 INFO ----------------------------------------------------------------------------------------------------------------------------------
+2026-06-11T22:18:27+0200 INFO Total                                                                                             2.6 MB/s |  28 MB     00:10     
+2026-06-11T22:18:27+0200 DEBUG Using rpmkeys executable at /usr/bin/rpmkeys to verify signatures
+2026-06-11T22:18:27+0200 CRITICAL Importing GPG key 0xFD431D51:
+ Userid     : "Red Hat, Inc. (release key 2) <security@redhat.com>"
+ Fingerprint: 567E 347A D004 4ADE 55BA 8A5F 199E 2F91 FD43 1D51
+ From       : /etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+2026-06-11T22:18:28+0200 INFO Key imported successfully
+2026-06-11T22:18:28+0200 CRITICAL Importing GPG key 0x5A6340B3:
+ Userid     : "Red Hat, Inc. (auxiliary key 3) <security@redhat.com>"
+ Fingerprint: 7E46 2425 8C40 6535 D56D 6F13 5054 E4A4 5A63 40B3
+ From       : /etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+2026-06-11T22:18:29+0200 INFO Key imported successfully
+2026-06-11T22:18:31+0200 INFO Running transaction check
+2026-06-11T22:18:31+0200 INFO Transaction check succeeded.
+2026-06-11T22:18:31+0200 INFO Running transaction test
+2026-06-11T22:18:33+0200 INFO Transaction test succeeded.
+2026-06-11T22:18:33+0200 DDEBUG timer: transaction test: 1814 ms
+2026-06-11T22:18:33+0200 INFO Running transaction
+2026-06-11T22:18:33+0200 DEBUG RPMDB altered outside of DNF.
+2026-06-11T22:18:33+0200 DDEBUG RPM transaction start.
+2026-06-11T22:18:52+0200 DDEBUG RPM transaction over.
+2026-06-11T22:18:53+0200 DDEBUG timer: verify transaction: 858 ms
+2026-06-11T22:18:53+0200 DDEBUG timer: transaction: 20108 ms
+2026-06-11T22:18:53+0200 DEBUG Completion plugin: Generating completion cache...
+2026-06-11T22:18:56+0200 INFO Installed products updated.
+2026-06-11T22:18:57+0200 DEBUG Installed: ansible-builder-3.1.1-2.1.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: ansible-core-1:2.16.18-1.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: ansible-lint-26.4.0-1.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: ansible-navigator-26.4.0-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: bindep-2.13.0-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: git-core-2.52.0-1.el9.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: libnsl2-2.0.0-1.el9.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: mpdecimal-2.5.1-3.el9.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-3.12.9-1.el9_6.2.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-ansible-compat-26.3.0-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-ansible-runner-2.4.2-3.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-attrs-22.2.0-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-black-26.3.1-1.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-bracex-2.4-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-cffi-2.0.0-1.el9ap.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-click-8.3.3-1.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-cryptography-46.0.5-2.el9ap.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-daemon-3.1.2-3.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-distro-1.9.0-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-filelock-3.13.1-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-jinja2-3.1.6-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-jsonschema-4.21.1-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-jsonschema-specifications-2023.12.1-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-libs-3.12.9-1.el9_6.2.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-lockfile-1:0.12.2-3.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-markupsafe-2.1.5-2.el9ap.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-mypy-extensions-1.0.0-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-onigurumacffi-1.3.0-2.el9ap.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-packaging-23.2-2.el9.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-parsley-1.3-4.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-pathspec-1.0.4-1.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-pbr-6.0.0-3.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-pexpect-4.9.0-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-pip-wheel-23.2.1-5.el9.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-platformdirs-4.2.0-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-ply-3.11-2.el9.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-ptyprocess-0.7.0-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-pycparser-2.20-2.el9.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-pytokens-0.4.1-1.el9ap.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-pyyaml-6.0.1-2.el9.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-referencing-0.36.2-3.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-resolvelib-1.0.1-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-rpds-py-0.18.1-3.el9ap.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-ruamel-yaml-0.18.15-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-ruamel-yaml-clib-0.2.15-2.el9ap.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-setuptools-68.2.2-5.el9_6.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-subprocess-tee-0.4.2-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-typing-extensions-4.15.0-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: python3.12-wcmatch-8.5-2.el9ap.noarch
+2026-06-11T22:18:57+0200 DEBUG Installed: sshpass-1.09-5.el9ap.x86_64
+2026-06-11T22:18:57+0200 DEBUG Installed: yamllint-1.38.0-1.el9ap.noarch
+2026-06-11T22:18:58+0200 INFO Complete!
+2026-06-11T22:18:58+0200 DDEBUG Cleaning up.
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/rhel-9-for-x86_64-appstream-rpms-3dc6dc0880df5476/packages/python3.12-setuptools-68.2.2-5.el9_6.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/yamllint-1.38.0-1.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-parsley-1.3-4.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-daemon-3.1.2-3.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-onigurumacffi-1.3.0-2.el9ap.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-platformdirs-4.2.0-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-wcmatch-8.5-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-pytokens-0.4.1-1.el9ap.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/sshpass-1.09-5.el9ap.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/rhel-9-for-x86_64-appstream-rpms-3dc6dc0880df5476/packages/python3.12-ply-3.11-2.el9.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/ansible-lint-26.4.0-1.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-pbr-6.0.0-3.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-lockfile-0.12.2-3.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-mypy-extensions-1.0.0-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-subprocess-tee-0.4.2-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/rhel-9-for-x86_64-appstream-rpms-3dc6dc0880df5476/packages/python3.12-pycparser-2.20-2.el9.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-bracex-2.4-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/ansible-builder-3.1.1-2.1.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/ansible-navigator-26.4.0-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/rhel-9-for-x86_64-appstream-rpms-3dc6dc0880df5476/packages/python3.12-libs-3.12.9-1.el9_6.2.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-rpds-py-0.18.1-3.el9ap.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/rhel-9-for-x86_64-appstream-rpms-3dc6dc0880df5476/packages/git-core-2.52.0-1.el9.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-cryptography-46.0.5-2.el9ap.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/rhel-9-for-x86_64-appstream-rpms-3dc6dc0880df5476/packages/python3.12-3.12.9-1.el9_6.2.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-jsonschema-4.21.1-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-pexpect-4.9.0-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/rhel-9-for-x86_64-appstream-rpms-3dc6dc0880df5476/packages/python3.12-pyyaml-6.0.1-2.el9.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/bindep-2.13.0-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-ansible-runner-2.4.2-3.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/rhel-9-for-x86_64-appstream-rpms-3dc6dc0880df5476/packages/python3.12-pip-wheel-23.2.1-5.el9.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-jinja2-3.1.6-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-resolvelib-1.0.1-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-cffi-2.0.0-1.el9ap.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-ansible-compat-26.3.0-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-click-8.3.3-1.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-ptyprocess-0.7.0-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-referencing-0.36.2-3.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-typing-extensions-4.15.0-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-ruamel-yaml-clib-0.2.15-2.el9ap.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-packaging-23.2-2.el9.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/rhel-9-for-x86_64-appstream-rpms-3dc6dc0880df5476/packages/mpdecimal-2.5.1-3.el9.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-ruamel-yaml-0.18.15-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/rhel-9-for-x86_64-appstream-rpms-3dc6dc0880df5476/packages/libnsl2-2.0.0-1.el9.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-filelock-3.13.1-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-markupsafe-2.1.5-2.el9ap.x86_64.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-pathspec-1.0.4-1.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-distro-1.9.0-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-black-26.3.1-1.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/ansible-core-2.16.18-1.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-jsonschema-specifications-2023.12.1-2.el9ap.noarch.rpm removed
+2026-06-11T22:18:58+0200 DDEBUG /var/cache/dnf/ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms-6bbc0b1ae6fe4bca/packages/python3.12-attrs-22.2.0-2.el9ap.noarch.rpm removed
+2026-06-13T14:57:28+0200 INFO --- logging initialized ---
+2026-06-13T14:57:28+0200 DDEBUG timer: config: 7 ms
+2026-06-13T14:57:30+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-13T14:57:30+0200 INFO Updating Subscription Management repositories.
+2026-06-13T14:57:36+0200 DEBUG YUM version: 4.10.0
+2026-06-13T14:57:36+0200 DDEBUG Command: yum repolist 
+2026-06-13T14:57:36+0200 DDEBUG Installroot: /
+2026-06-13T14:57:36+0200 DDEBUG Releasever: 9
+2026-06-13T14:57:36+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-13T14:57:36+0200 DDEBUG Base command: repolist
+2026-06-13T14:57:36+0200 DDEBUG Extra commands: ['repolist']
+2026-06-13T14:57:36+0200 DDEBUG Cleaning up.
+2026-06-13T15:11:26+0200 INFO --- logging initialized ---
+2026-06-13T15:11:26+0200 DDEBUG timer: config: 11 ms
+2026-06-13T15:11:27+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-13T15:11:27+0200 INFO Updating Subscription Management repositories.
+2026-06-13T15:11:31+0200 DEBUG DNF version: 4.10.0
+2026-06-13T15:11:31+0200 DDEBUG Command: dnf makecache --timer 
+2026-06-13T15:11:31+0200 DDEBUG Installroot: /
+2026-06-13T15:11:31+0200 DDEBUG Releasever: 9
+2026-06-13T15:11:31+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-13T15:11:31+0200 DDEBUG Base command: makecache
+2026-06-13T15:11:31+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-06-13T15:11:32+0200 DEBUG Making cache files for all metadata files.
+2026-06-13T15:11:32+0200 WARNING Failed determining last makecache time.
+2026-06-13T15:11:32+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-06-13T15:11:32+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-06-13T15:11:32+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-06-13T15:11:32+0200 DEBUG reviving: 'rhel-9-for-x86_64-baseos-rpms' can be revived - repomd matches.
+2026-06-13T15:11:34+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Thu 11 Jun 2026 01:50:26 PM EET.
+2026-06-13T15:11:34+0200 DEBUG reviving: 'rhel-9-for-x86_64-appstream-rpms' can be revived - repomd matches.
+2026-06-13T15:11:37+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Thu 11 Jun 2026 01:58:57 PM EET.
+2026-06-13T15:11:38+0200 DEBUG reviving: 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms' can be revived - repomd matches.
+2026-06-13T15:11:38+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Thu 11 Jun 2026 03:06:29 AM EET.
+2026-06-13T15:11:38+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-06-13T15:11:39+0200 DDEBUG timer: sack setup: 7607 ms
+2026-06-13T15:11:39+0200 INFO Metadata cache created.
+2026-06-13T15:11:39+0200 DDEBUG Cleaning up.
+2026-06-13T16:28:27+0200 INFO --- logging initialized ---
+2026-06-13T16:28:27+0200 DDEBUG timer: config: 18 ms
+2026-06-13T16:28:27+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-13T16:28:27+0200 INFO Updating Subscription Management repositories.
+2026-06-13T16:28:32+0200 DEBUG DNF version: 4.10.0
+2026-06-13T16:28:32+0200 DDEBUG Command: dnf makecache --timer 
+2026-06-13T16:28:32+0200 DDEBUG Installroot: /
+2026-06-13T16:28:32+0200 DDEBUG Releasever: 9
+2026-06-13T16:28:32+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-13T16:28:32+0200 DDEBUG Base command: makecache
+2026-06-13T16:28:32+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-06-13T16:28:32+0200 DEBUG Making cache files for all metadata files.
+2026-06-13T16:28:32+0200 INFO Metadata cache refreshed recently.
+2026-06-13T16:28:32+0200 DDEBUG Cleaning up.
+2026-06-13T17:54:26+0200 INFO --- logging initialized ---
+2026-06-13T17:54:26+0200 DDEBUG timer: config: 21 ms
+2026-06-13T17:54:27+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-13T17:54:27+0200 INFO Updating Subscription Management repositories.
+2026-06-13T17:54:31+0200 DEBUG DNF version: 4.10.0
+2026-06-13T17:54:31+0200 DDEBUG Command: dnf makecache --timer 
+2026-06-13T17:54:31+0200 DDEBUG Installroot: /
+2026-06-13T17:54:31+0200 DDEBUG Releasever: 9
+2026-06-13T17:54:31+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-13T17:54:31+0200 DDEBUG Base command: makecache
+2026-06-13T17:54:31+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-06-13T17:54:32+0200 DEBUG Making cache files for all metadata files.
+2026-06-13T17:54:32+0200 INFO Metadata cache refreshed recently.
+2026-06-13T17:54:32+0200 DDEBUG Cleaning up.
+2026-06-13T19:23:26+0200 INFO --- logging initialized ---
+2026-06-13T19:23:26+0200 DDEBUG timer: config: 14 ms
+2026-06-13T19:23:27+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-13T19:23:27+0200 INFO Updating Subscription Management repositories.
+2026-06-13T19:23:31+0200 DEBUG DNF version: 4.10.0
+2026-06-13T19:23:31+0200 DDEBUG Command: dnf makecache --timer 
+2026-06-13T19:23:31+0200 DDEBUG Installroot: /
+2026-06-13T19:23:31+0200 DDEBUG Releasever: 9
+2026-06-13T19:23:31+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-13T19:23:31+0200 DDEBUG Base command: makecache
+2026-06-13T19:23:31+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-06-13T19:23:32+0200 DEBUG Making cache files for all metadata files.
+2026-06-13T19:23:32+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-06-13T19:23:32+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-06-13T19:23:32+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-06-13T19:23:32+0200 DEBUG reviving: 'rhel-9-for-x86_64-baseos-rpms' can be revived - repomd matches.
+2026-06-13T19:23:34+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Thu 11 Jun 2026 01:50:26 PM EET.
+2026-06-13T19:23:34+0200 DEBUG reviving: 'rhel-9-for-x86_64-appstream-rpms' can be revived - repomd matches.
+2026-06-13T19:23:39+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Thu 11 Jun 2026 01:58:57 PM EET.
+2026-06-13T19:23:40+0200 DEBUG reviving: 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms' can be revived - repomd matches.
+2026-06-13T19:23:40+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Thu 11 Jun 2026 03:06:29 AM EET.
+2026-06-13T19:23:40+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-06-13T19:23:43+0200 DDEBUG timer: sack setup: 11454 ms
+2026-06-13T19:23:43+0200 INFO Metadata cache created.
+2026-06-13T19:23:43+0200 DDEBUG Cleaning up.
+2026-06-13T20:39:26+0200 INFO --- logging initialized ---
+2026-06-13T20:39:26+0200 DDEBUG timer: config: 27 ms
+2026-06-13T20:39:27+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-13T20:39:27+0200 INFO Updating Subscription Management repositories.
+2026-06-13T20:39:32+0200 DEBUG DNF version: 4.10.0
+2026-06-13T20:39:32+0200 DDEBUG Command: dnf makecache --timer 
+2026-06-13T20:39:32+0200 DDEBUG Installroot: /
+2026-06-13T20:39:32+0200 DDEBUG Releasever: 9
+2026-06-13T20:39:32+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-13T20:39:32+0200 DDEBUG Base command: makecache
+2026-06-13T20:39:32+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-06-13T20:39:32+0200 DEBUG Making cache files for all metadata files.
+2026-06-13T20:39:32+0200 INFO Metadata cache refreshed recently.
+2026-06-13T20:39:32+0200 DDEBUG Cleaning up.
+2026-06-13T21:03:22+0200 INFO --- logging initialized ---
+2026-06-13T21:03:22+0200 DDEBUG timer: config: 10 ms
+2026-06-13T21:03:23+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-13T21:03:23+0200 INFO Updating Subscription Management repositories.
+2026-06-13T21:03:27+0200 DEBUG YUM version: 4.10.0
+2026-06-13T21:03:27+0200 DDEBUG Command: yum repolist 
+2026-06-13T21:03:27+0200 DDEBUG Installroot: /
+2026-06-13T21:03:27+0200 DDEBUG Releasever: 9
+2026-06-13T21:03:27+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-13T21:03:27+0200 DDEBUG Base command: repolist
+2026-06-13T21:03:27+0200 DDEBUG Extra commands: ['repolist']
+2026-06-13T21:03:28+0200 DDEBUG Cleaning up.
+2026-06-13T21:04:24+0200 INFO --- logging initialized ---
+2026-06-13T21:04:24+0200 DDEBUG timer: config: 8 ms
+2026-06-13T21:04:24+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-13T21:04:24+0200 INFO Updating Subscription Management repositories.
+2026-06-13T21:04:29+0200 DEBUG YUM version: 4.10.0
+2026-06-13T21:04:29+0200 DDEBUG Command: yum repolist 
+2026-06-13T21:04:29+0200 DDEBUG Installroot: /
+2026-06-13T21:04:29+0200 DDEBUG Releasever: 9
+2026-06-13T21:04:29+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-13T21:04:29+0200 DDEBUG Base command: repolist
+2026-06-13T21:04:29+0200 DDEBUG Extra commands: ['repolist']
+2026-06-13T21:04:30+0200 DDEBUG Cleaning up.
+2026-06-20T16:46:33+0200 INFO --- logging initialized ---
+2026-06-20T16:46:33+0200 DDEBUG timer: config: 6 ms
+2026-06-20T16:46:33+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-20T16:46:33+0200 INFO Updating Subscription Management repositories.
+2026-06-20T16:46:38+0200 DEBUG DNF version: 4.10.0
+2026-06-20T16:46:38+0200 DDEBUG Command: dnf makecache --timer 
+2026-06-20T16:46:38+0200 DDEBUG Installroot: /
+2026-06-20T16:46:38+0200 DDEBUG Releasever: 9
+2026-06-20T16:46:38+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-20T16:46:38+0200 DDEBUG Base command: makecache
+2026-06-20T16:46:38+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-06-20T16:46:39+0200 DEBUG Making cache files for all metadata files.
+2026-06-20T16:46:39+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-06-20T16:46:39+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-06-20T16:46:39+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-06-20T16:46:39+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-baseos-rpms', mismatched repomd.
+2026-06-20T16:46:39+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-baseos-rpms
+2026-06-20T16:48:15+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Wed 17 Jun 2026 11:11:47 AM EET.
+2026-06-20T16:48:15+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-appstream-rpms', mismatched repomd.
+2026-06-20T16:48:15+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-appstream-rpms
+2026-06-20T16:49:53+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Wed 17 Jun 2026 05:14:36 PM EET.
+2026-06-20T16:49:54+0200 DEBUG reviving: 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms' can be revived - repomd matches.
+2026-06-20T16:49:54+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Thu 11 Jun 2026 03:06:29 AM EET.
+2026-06-20T16:49:54+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-06-20T16:50:02+0200 DDEBUG timer: sack setup: 203544 ms
+2026-06-20T16:50:02+0200 DEBUG Completion plugin: Generating completion cache...
+2026-06-20T16:50:03+0200 INFO Metadata cache created.
+2026-06-20T16:50:03+0200 DDEBUG Cleaning up.
+2026-06-20T18:23:33+0200 INFO --- logging initialized ---
+2026-06-20T18:23:33+0200 DDEBUG timer: config: 16 ms
+2026-06-20T18:23:34+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-20T18:23:34+0200 INFO Updating Subscription Management repositories.
+2026-06-20T18:23:41+0200 DEBUG DNF version: 4.10.0
+2026-06-20T18:23:41+0200 DDEBUG Command: dnf makecache --timer 
+2026-06-20T18:23:41+0200 DDEBUG Installroot: /
+2026-06-20T18:23:41+0200 DDEBUG Releasever: 9
+2026-06-20T18:23:41+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-20T18:23:41+0200 DDEBUG Base command: makecache
+2026-06-20T18:23:41+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-06-20T18:23:42+0200 DEBUG Making cache files for all metadata files.
+2026-06-20T18:23:42+0200 INFO Metadata cache refreshed recently.
+2026-06-20T18:23:42+0200 DDEBUG Cleaning up.
+2026-06-20T19:24:17+0200 INFO --- logging initialized ---
+2026-06-20T19:24:17+0200 DDEBUG timer: config: 13 ms
+2026-06-20T19:24:18+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-20T19:24:18+0200 INFO Updating Subscription Management repositories.
+2026-06-20T19:24:23+0200 DEBUG DNF version: 4.10.0
+2026-06-20T19:24:23+0200 DDEBUG Command: dnf install htop 
+2026-06-20T19:24:23+0200 DDEBUG Installroot: /
+2026-06-20T19:24:23+0200 DDEBUG Releasever: 9
+2026-06-20T19:24:23+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-20T19:24:23+0200 DDEBUG Base command: install
+2026-06-20T19:24:23+0200 DDEBUG Extra commands: ['install', 'htop']
+2026-06-20T19:24:24+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-06-20T19:24:25+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-baseos-rpms
+2026-06-20T19:24:25+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Wed 17 Jun 2026 11:11:47 AM EET.
+2026-06-20T19:24:25+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-appstream-rpms
+2026-06-20T19:24:26+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Wed 17 Jun 2026 05:14:36 PM EET.
+2026-06-20T19:24:26+0200 DEBUG repo: using cache for: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-06-20T19:24:26+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Thu 11 Jun 2026 03:06:29 AM EET.
+2026-06-20T19:24:26+0200 INFO Last metadata expiration check: 2:34:32 ago on Sat 20 Jun 2026 04:49:54 PM EET.
+2026-06-20T19:24:28+0200 DDEBUG timer: sack setup: 4553 ms
+2026-06-20T19:24:28+0200 INFO No match for argument: [1mhtop(B[m
+2026-06-20T19:24:28+0200 DDEBUG Cleaning up.
+2026-06-20T19:24:28+0200 SUBDEBUG 
+Traceback (most recent call last):
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 67, in main
+    return _main(base, args, cli_class, option_parser_class)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 106, in _main
+    return cli_run(cli, base)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 122, in cli_run
+    cli.run()
+  File "/usr/lib/python3.9/site-packages/dnf/cli/cli.py", line 1055, in run
+    return self.command.run()
+  File "/usr/lib/python3.9/site-packages/dnf/cli/commands/install.py", line 118, in run
+    raise dnf.exceptions.PackagesNotAvailableError(_("Unable to find a match"),
+dnf.exceptions.PackagesNotAvailableError: Unable to find a match: htop
+2026-06-20T19:24:28+0200 CRITICAL Error: Unable to find a match: htop
+2026-06-20T19:24:42+0200 INFO --- logging initialized ---
+2026-06-20T19:24:42+0200 DDEBUG timer: config: 11 ms
+2026-06-20T19:24:42+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-20T19:24:42+0200 INFO Updating Subscription Management repositories.
+2026-06-20T19:24:47+0200 DEBUG YUM version: 4.10.0
+2026-06-20T19:24:47+0200 DDEBUG Command: yum repolist 
+2026-06-20T19:24:47+0200 DDEBUG Installroot: /
+2026-06-20T19:24:47+0200 DDEBUG Releasever: 9
+2026-06-20T19:24:47+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-20T19:24:47+0200 DDEBUG Base command: repolist
+2026-06-20T19:24:47+0200 DDEBUG Extra commands: ['repolist']
+2026-06-20T19:24:48+0200 DDEBUG Cleaning up.
+2026-06-20T19:59:23+0200 INFO --- logging initialized ---
+2026-06-20T19:59:23+0200 DDEBUG timer: config: 11 ms
+2026-06-20T19:59:24+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-20T19:59:24+0200 INFO Updating Subscription Management repositories.
+2026-06-20T19:59:29+0200 DEBUG DNF version: 4.10.0
+2026-06-20T19:59:29+0200 DDEBUG Command: dnf makecache --timer 
+2026-06-20T19:59:29+0200 DDEBUG Installroot: /
+2026-06-20T19:59:29+0200 DDEBUG Releasever: 9
+2026-06-20T19:59:29+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-20T19:59:29+0200 DDEBUG Base command: makecache
+2026-06-20T19:59:29+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-06-20T19:59:30+0200 DEBUG Making cache files for all metadata files.
+2026-06-20T19:59:30+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-06-20T19:59:30+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-06-20T19:59:30+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-06-20T19:59:30+0200 DEBUG reviving: 'rhel-9-for-x86_64-baseos-rpms' can be revived - repomd matches.
+2026-06-20T19:59:31+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Wed 17 Jun 2026 11:11:47 AM EET.
+2026-06-20T19:59:32+0200 DEBUG reviving: 'rhel-9-for-x86_64-appstream-rpms' can be revived - repomd matches.
+2026-06-20T19:59:33+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Wed 17 Jun 2026 05:14:36 PM EET.
+2026-06-20T19:59:33+0200 DEBUG reviving: 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms' can be revived - repomd matches.
+2026-06-20T19:59:33+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Thu 11 Jun 2026 03:06:29 AM EET.
+2026-06-20T19:59:33+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-06-20T19:59:36+0200 DDEBUG timer: sack setup: 5947 ms
+2026-06-20T19:59:36+0200 INFO Metadata cache created.
+2026-06-20T19:59:36+0200 DDEBUG Cleaning up.
+2026-06-20T21:03:33+0200 INFO --- logging initialized ---
+2026-06-20T21:03:33+0200 DDEBUG timer: config: 15 ms
+2026-06-20T21:03:34+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-20T21:03:34+0200 INFO Updating Subscription Management repositories.
+2026-06-20T21:03:39+0200 DEBUG DNF version: 4.10.0
+2026-06-20T21:03:39+0200 DDEBUG Command: dnf makecache --timer 
+2026-06-20T21:03:39+0200 DDEBUG Installroot: /
+2026-06-20T21:03:39+0200 DDEBUG Releasever: 9
+2026-06-20T21:03:39+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-20T21:03:39+0200 DDEBUG Base command: makecache
+2026-06-20T21:03:39+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-06-20T21:03:40+0200 DEBUG Making cache files for all metadata files.
+2026-06-20T21:03:40+0200 INFO Metadata cache refreshed recently.
+2026-06-20T21:03:40+0200 DDEBUG Cleaning up.
+2026-06-20T21:27:47+0200 INFO --- logging initialized ---
+2026-06-20T21:27:47+0200 DDEBUG timer: config: 13 ms
+2026-06-20T21:27:48+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-06-20T21:27:48+0200 INFO Updating Subscription Management repositories.
+2026-06-20T21:27:53+0200 DEBUG DNF version: 4.10.0
+2026-06-20T21:27:53+0200 DDEBUG Command: dnf install vim-enhanced 
+2026-06-20T21:27:53+0200 DDEBUG Installroot: /
+2026-06-20T21:27:53+0200 DDEBUG Releasever: 9
+2026-06-20T21:27:53+0200 DEBUG cachedir: /var/cache/dnf
+2026-06-20T21:27:53+0200 DDEBUG Base command: install
+2026-06-20T21:27:53+0200 DDEBUG Extra commands: ['install', 'vim-enhanced']
+2026-06-20T21:27:54+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-06-20T21:27:55+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-baseos-rpms
+2026-06-20T21:27:55+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Wed 17 Jun 2026 11:11:47 AM EET.
+2026-06-20T21:27:55+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-appstream-rpms
+2026-06-20T21:27:56+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Wed 17 Jun 2026 05:14:36 PM EET.
+2026-06-20T21:27:56+0200 DEBUG repo: using cache for: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-06-20T21:27:56+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Thu 11 Jun 2026 03:06:29 AM EET.
+2026-06-20T21:27:56+0200 INFO Last metadata expiration check: 1:28:23 ago on Sat 20 Jun 2026 07:59:33 PM EET.
+2026-06-20T21:27:58+0200 DDEBUG timer: sack setup: 3721 ms
+2026-06-20T21:27:58+0200 INFO Package vim-enhanced-2:8.2.2637-15.el9.x86_64 is already installed.
+2026-06-20T21:27:58+0200 DEBUG --> Starting dependency resolution
+2026-06-20T21:27:59+0200 DEBUG ---> Package vim-common.x86_64 2:8.2.2637-15.el9 will be upgraded
+2026-06-20T21:27:59+0200 DEBUG ---> Package vim-common.x86_64 2:8.2.2637-26.el9_8.5 will be an upgrade
+2026-06-20T21:27:59+0200 DEBUG ---> Package vim-enhanced.x86_64 2:8.2.2637-15.el9 will be upgraded
+2026-06-20T21:27:59+0200 DEBUG ---> Package vim-enhanced.x86_64 2:8.2.2637-26.el9_8.5 will be an upgrade
+2026-06-20T21:27:59+0200 DEBUG --> Finished dependency resolution
+2026-06-20T21:27:59+0200 DDEBUG timer: depsolve: 827 ms
+2026-06-20T21:27:59+0200 INFO Dependencies resolved.
+2026-06-20T21:27:59+0200 INFO ==========================================================================================================================================================
+ Package                        Architecture             Version                                 Repository                                          Size
+==========================================================================================================================================================
+Upgrading:
+ [1m[32mvim-common                    (B[m x86_64                   2:8.2.2637-26.el9_8.5                   rhel-9-for-x86_64-appstream-rpms                   7.0 M
+ [1m[32mvim-enhanced                  (B[m x86_64                   2:8.2.2637-26.el9_8.5                   rhel-9-for-x86_64-appstream-rpms                   1.8 M
+
+Transaction Summary
+==========================================================================================================================================================
+Upgrade  2 Packages
+
+2026-06-20T21:27:59+0200 INFO Total download size: 8.8 M
+2026-06-20T21:28:01+0200 INFO Downloading Packages:
+2026-06-20T21:28:04+0200 INFO ----------------------------------------------------------------------------------------------------------------------------------------------------------
+2026-06-20T21:28:04+0200 INFO Total                                                                                                                     2.8 MB/s | 8.8 MB     00:03     
+2026-06-20T21:28:04+0200 DEBUG Using rpmkeys executable at /bin/rpmkeys to verify signatures
+2026-06-20T21:28:04+0200 INFO Running transaction check
+2026-06-20T21:28:04+0200 INFO Transaction check succeeded.
+2026-06-20T21:28:04+0200 INFO Running transaction test
+2026-06-20T21:28:05+0200 INFO Transaction test succeeded.
+2026-06-20T21:28:05+0200 DDEBUG timer: transaction test: 789 ms
+2026-06-20T21:28:05+0200 INFO Running transaction
+2026-06-20T21:28:05+0200 DDEBUG RPM transaction start.
+2026-06-20T21:28:15+0200 DDEBUG RPM transaction over.
+2026-06-20T21:28:15+0200 DDEBUG timer: verify transaction: 714 ms
+2026-06-20T21:28:15+0200 DDEBUG timer: transaction: 10287 ms
+2026-06-20T21:28:15+0200 DEBUG Completion plugin: Generating completion cache...
+2026-06-20T21:28:18+0200 INFO Installed products updated.
+2026-06-20T21:28:19+0200 DEBUG Upgraded: vim-common-2:8.2.2637-26.el9_8.5.x86_64
+2026-06-20T21:28:19+0200 DEBUG Upgraded: vim-enhanced-2:8.2.2637-26.el9_8.5.x86_64
+2026-06-20T21:28:20+0200 INFO Complete!
+2026-06-20T21:28:20+0200 DDEBUG Cleaning up.
+2026-06-20T21:28:20+0200 DDEBUG /var/cache/dnf/rhel-9-for-x86_64-appstream-rpms-3dc6dc0880df5476/packages/vim-common-8.2.2637-26.el9_8.5.x86_64.rpm removed
+2026-06-20T21:28:20+0200 DDEBUG /var/cache/dnf/rhel-9-for-x86_64-appstream-rpms-3dc6dc0880df5476/packages/vim-enhanced-8.2.2637-26.el9_8.5.x86_64.rpm removed
+2026-08-12T18:31:24+0200 INFO --- logging initialized ---
+2026-08-12T18:31:24+0200 DDEBUG timer: config: 15 ms
+2026-08-12T18:31:25+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-12T18:31:25+0200 INFO Updating Subscription Management repositories.
+2026-08-12T18:31:49+0200 INFO 
+This system is registered with an entitlement server, but is not receiving updates. You can use subscription-manager to assign subscriptions.
+
+2026-08-12T18:31:49+0200 DEBUG DNF version: 4.10.0
+2026-08-12T18:31:49+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-12T18:31:49+0200 DDEBUG Installroot: /
+2026-08-12T18:31:49+0200 DDEBUG Releasever: 9
+2026-08-12T18:31:49+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-12T18:31:49+0200 DDEBUG Base command: makecache
+2026-08-12T18:31:49+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-12T18:31:50+0200 DEBUG Making cache files for all metadata files.
+2026-08-12T18:31:50+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-08-12T18:31:50+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-08-12T18:31:50+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-08-12T18:31:51+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-baseos-rpms', mismatched repomd.
+2026-08-12T18:31:51+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-baseos-rpms
+2026-08-12T18:32:41+0200 DEBUG error: Curl error (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/a4aea2e429595a167da77b93823450bd5f4764dfda8162d9c7e89cbe2671873c-primary.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds] (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/a4aea2e429595a167da77b93823450bd5f4764dfda8162d9c7e89cbe2671873c-primary.xml.gz).
+2026-08-12T18:32:41+0200 DEBUG error: Curl error (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/381317ab9663c15839f3c21267b810a70e98d9cd788b3e709775a94ecf365398-filelists.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds] (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/381317ab9663c15839f3c21267b810a70e98d9cd788b3e709775a94ecf365398-filelists.xml.gz).
+2026-08-12T18:34:25+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Wed 12 Aug 2026 11:47:05 AM EET.
+2026-08-12T18:34:26+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-appstream-rpms', mismatched repomd.
+2026-08-12T18:34:26+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-appstream-rpms
+2026-08-12T18:35:16+0200 DEBUG error: Curl error (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/5034608e786ff24a605398b2e825b8ad46039ac80c10f9de018e6ca393741db9-filelists.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds] (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/5034608e786ff24a605398b2e825b8ad46039ac80c10f9de018e6ca393741db9-filelists.xml.gz).
+2026-08-12T18:37:04+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Wed 12 Aug 2026 11:56:19 AM EET.
+2026-08-12T18:37:05+0200 DEBUG reviving: failed for 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms', mismatched repomd.
+2026-08-12T18:37:05+0200 DEBUG repo: downloading from remote: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-08-12T18:37:14+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Thu 06 Aug 2026 11:09:42 PM EET.
+2026-08-12T18:37:14+0200 INFO Last metadata expiration check: 0:00:07 ago on Wed 12 Aug 2026 06:37:07 PM EET.
+2026-08-12T18:37:14+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-08-12T18:37:24+0200 DDEBUG timer: sack setup: 334021 ms
+2026-08-12T18:37:24+0200 DEBUG Completion plugin: Generating completion cache...
+2026-08-12T18:37:25+0200 INFO Metadata cache created.
+2026-08-12T18:37:25+0200 DDEBUG Cleaning up.
+2026-08-12T20:24:24+0200 INFO --- logging initialized ---
+2026-08-12T20:24:24+0200 DDEBUG timer: config: 16 ms
+2026-08-12T20:24:25+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-12T20:24:25+0200 INFO Updating Subscription Management repositories.
+2026-08-12T20:24:30+0200 DEBUG DNF version: 4.10.0
+2026-08-12T20:24:30+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-12T20:24:30+0200 DDEBUG Installroot: /
+2026-08-12T20:24:30+0200 DDEBUG Releasever: 9
+2026-08-12T20:24:30+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-12T20:24:30+0200 DDEBUG Base command: makecache
+2026-08-12T20:24:30+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-12T20:24:30+0200 DEBUG Making cache files for all metadata files.
+2026-08-12T20:24:30+0200 INFO Metadata cache refreshed recently.
+2026-08-12T20:24:30+0200 DDEBUG Cleaning up.
+2026-08-17T17:12:28+0200 INFO --- logging initialized ---
+2026-08-17T17:12:28+0200 DDEBUG timer: config: 8 ms
+2026-08-17T17:12:29+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-17T17:12:29+0200 INFO Updating Subscription Management repositories.
+2026-08-17T17:12:34+0200 DEBUG DNF version: 4.10.0
+2026-08-17T17:12:34+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-17T17:12:34+0200 DDEBUG Installroot: /
+2026-08-17T17:12:34+0200 DDEBUG Releasever: 9
+2026-08-17T17:12:34+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-17T17:12:34+0200 DDEBUG Base command: makecache
+2026-08-17T17:12:34+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-17T17:12:35+0200 DEBUG Making cache files for all metadata files.
+2026-08-17T17:12:37+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-08-17T17:12:37+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-08-17T17:12:37+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-08-17T17:12:38+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-baseos-rpms', mismatched repomd.
+2026-08-17T17:12:38+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-baseos-rpms
+2026-08-17T17:14:02+0200 DEBUG error: Curl error (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/f37f6bff29014e698b54f81318560cb93914aca9103df2825293ff34c50c96fd-primary.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds] (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/f37f6bff29014e698b54f81318560cb93914aca9103df2825293ff34c50c96fd-primary.xml.gz).
+2026-08-17T17:16:28+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Mon 17 Aug 2026 03:22:59 PM EET.
+2026-08-17T17:16:38+0200 DEBUG error: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com] (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml).
+2026-08-17T17:16:38+0200 WARNING Errors during downloading metadata for repository 'rhel-9-for-x86_64-appstream-rpms':
+  - Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-08-17T17:16:38+0200 DDEBUG Cleaning up.
+2026-08-17T17:16:38+0200 SUBDEBUG 
+Traceback (most recent call last):
+  File "/usr/lib/python3.9/site-packages/dnf/repo.py", line 573, in load
+    ret = self._repo.load()
+  File "/usr/lib64/python3.9/site-packages/libdnf/repo.py", line 331, in load
+    return _repo.Repo_load(self)
+libdnf._error.Error: Failed to download metadata for repo 'rhel-9-for-x86_64-appstream-rpms': Cannot download repomd.xml: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 67, in main
+    return _main(base, args, cli_class, option_parser_class)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 106, in _main
+    return cli_run(cli, base)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 122, in cli_run
+    cli.run()
+  File "/usr/lib/python3.9/site-packages/dnf/cli/cli.py", line 1055, in run
+    return self.command.run()
+  File "/usr/lib/python3.9/site-packages/dnf/cli/commands/makecache.py", line 50, in run
+    return self.base.update_cache(timer)
+  File "/usr/lib/python3.9/site-packages/dnf/base.py", line 370, in update_cache
+    self.fill_sack(load_system_repo=False, load_available_repos=True)  # performs the md sync
+  File "/usr/lib/python3.9/site-packages/dnf/base.py", line 399, in fill_sack
+    self._add_repo_to_sack(r)
+  File "/usr/lib/python3.9/site-packages/dnf/base.py", line 139, in _add_repo_to_sack
+    repo.load()
+  File "/usr/lib/python3.9/site-packages/dnf/repo.py", line 580, in load
+    raise dnf.exceptions.RepoError(str(e))
+dnf.exceptions.RepoError: Failed to download metadata for repo 'rhel-9-for-x86_64-appstream-rpms': Cannot download repomd.xml: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-08-17T17:16:38+0200 CRITICAL Error: Failed to download metadata for repo 'rhel-9-for-x86_64-appstream-rpms': Cannot download repomd.xml: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-08-17T18:20:28+0200 INFO --- logging initialized ---
+2026-08-17T18:20:28+0200 DDEBUG timer: config: 11 ms
+2026-08-17T18:20:29+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-17T18:20:29+0200 INFO Updating Subscription Management repositories.
+2026-08-17T18:20:43+0200 INFO 
+This system is registered with an entitlement server, but is not receiving updates. You can use subscription-manager to assign subscriptions.
+
+2026-08-17T18:20:43+0200 DEBUG DNF version: 4.10.0
+2026-08-17T18:20:43+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-17T18:20:43+0200 DDEBUG Installroot: /
+2026-08-17T18:20:43+0200 DDEBUG Releasever: 9
+2026-08-17T18:20:43+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-17T18:20:43+0200 DDEBUG Base command: makecache
+2026-08-17T18:20:43+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-17T18:20:43+0200 DEBUG Making cache files for all metadata files.
+2026-08-17T18:20:43+0200 INFO Metadata cache refreshed recently.
+2026-08-17T18:20:43+0200 DDEBUG Cleaning up.
+2026-08-17T18:36:02+0200 INFO --- logging initialized ---
+2026-08-17T18:36:02+0200 DDEBUG timer: config: 4 ms
+2026-08-17T18:36:02+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-17T18:36:02+0200 INFO Updating Subscription Management repositories.
+2026-08-17T18:36:07+0200 DEBUG DNF version: 4.10.0
+2026-08-17T18:36:07+0200 DDEBUG Command: dnf install httpd vsftpd 
+2026-08-17T18:36:07+0200 DDEBUG Installroot: /
+2026-08-17T18:36:07+0200 DDEBUG Releasever: 9
+2026-08-17T18:36:07+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-17T18:36:07+0200 DDEBUG Base command: install
+2026-08-17T18:36:07+0200 DDEBUG Extra commands: ['install', 'httpd', 'vsftpd']
+2026-08-17T18:36:08+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-08-17T18:36:08+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-baseos-rpms
+2026-08-17T18:36:09+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Mon 17 Aug 2026 03:22:59 PM EET.
+2026-08-17T18:36:29+0200 DEBUG error: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com] (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml).
+2026-08-17T18:36:45+0200 DEBUG error: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com] (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml).
+2026-08-17T18:36:45+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-appstream-rpms', mismatched repomd.
+2026-08-17T18:36:45+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-appstream-rpms
+2026-08-17T18:37:51+0200 DEBUG error: Curl error (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/deeb450a21fd77cb9f7310196f3ebb8fe93ed26791452542a7a1fc208dd1e6c5-filelists.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds] (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/deeb450a21fd77cb9f7310196f3ebb8fe93ed26791452542a7a1fc208dd1e6c5-filelists.xml.gz).
+2026-08-17T18:39:33+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Mon 17 Aug 2026 03:50:24 PM EET.
+2026-08-17T18:39:43+0200 DEBUG error: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com] (https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml).
+2026-08-17T18:39:44+0200 DEBUG reviving: 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms' can be revived - repomd matches.
+2026-08-17T18:39:44+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Thu 06 Aug 2026 11:09:42 PM EET.
+2026-08-17T18:39:51+0200 DDEBUG timer: sack setup: 223931 ms
+2026-08-17T18:39:51+0200 DEBUG Completion plugin: Generating completion cache...
+2026-08-17T18:39:53+0200 DEBUG --> Starting dependency resolution
+2026-08-17T18:39:54+0200 DEBUG ---> Package apr-util.x86_64 1.6.1-23.el9 will be installed
+2026-08-17T18:39:54+0200 DEBUG ---> Package apr-util-bdb.x86_64 1.6.1-23.el9 will be installed
+2026-08-17T18:39:54+0200 DEBUG ---> Package apr-util-openssl.x86_64 1.6.1-23.el9 will be installed
+2026-08-17T18:39:54+0200 DEBUG ---> Package apr.x86_64 1.7.0-12.el9_3 will be installed
+2026-08-17T18:39:54+0200 DEBUG ---> Package redhat-logos-httpd.noarch 90.6-1.el9 will be installed
+2026-08-17T18:39:54+0200 DEBUG ---> Package vsftpd.x86_64 3.0.5-8.el9 will be installed
+2026-08-17T18:39:54+0200 DEBUG ---> Package mod_http2.x86_64 2.0.26-6.el9_8.1 will be installed
+2026-08-17T18:39:54+0200 DEBUG ---> Package httpd.x86_64 2.4.62-13.el9_8.5 will be installed
+2026-08-17T18:39:54+0200 DEBUG ---> Package httpd-core.x86_64 2.4.62-13.el9_8.5 will be installed
+2026-08-17T18:39:54+0200 DEBUG ---> Package httpd-filesystem.noarch 2.4.62-13.el9_8.5 will be installed
+2026-08-17T18:39:54+0200 DEBUG ---> Package httpd-tools.x86_64 2.4.62-13.el9_8.5 will be installed
+2026-08-17T18:39:54+0200 DEBUG ---> Package mod_lua.x86_64 2.4.62-13.el9_8.5 will be installed
+2026-08-17T18:39:54+0200 DEBUG --> Finished dependency resolution
+2026-08-17T18:39:54+0200 DDEBUG timer: depsolve: 902 ms
+2026-08-17T18:39:54+0200 INFO Dependencies resolved.
+2026-08-17T18:39:54+0200 INFO ==============================================================================================
+ Package              Arch     Version               Repository                          Size
+==============================================================================================
+Installing:
+ [1m[32mhttpd               (B[m x86_64   2.4.62-13.el9_8.5     rhel-9-for-x86_64-appstream-rpms    55 k
+ [1m[32mvsftpd              (B[m x86_64   3.0.5-8.el9           rhel-9-for-x86_64-appstream-rpms   174 k
+Installing dependencies:
+ [1m[32mapr                 (B[m x86_64   1.7.0-12.el9_3        rhel-9-for-x86_64-appstream-rpms   126 k
+ [1m[32mapr-util            (B[m x86_64   1.6.1-23.el9          rhel-9-for-x86_64-appstream-rpms    97 k
+ [1m[32mapr-util-bdb        (B[m x86_64   1.6.1-23.el9          rhel-9-for-x86_64-appstream-rpms    14 k
+ [1m[32mhttpd-core          (B[m x86_64   2.4.62-13.el9_8.5     rhel-9-for-x86_64-appstream-rpms   1.5 M
+ [1m[32mhttpd-filesystem    (B[m noarch   2.4.62-13.el9_8.5     rhel-9-for-x86_64-appstream-rpms    19 k
+ [1m[32mhttpd-tools         (B[m x86_64   2.4.62-13.el9_8.5     rhel-9-for-x86_64-appstream-rpms    88 k
+ [1m[32mredhat-logos-httpd  (B[m noarch   90.6-1.el9            rhel-9-for-x86_64-appstream-rpms    15 k
+Installing weak dependencies:
+ [1m[32mapr-util-openssl    (B[m x86_64   1.6.1-23.el9          rhel-9-for-x86_64-appstream-rpms    17 k
+ [1m[32mmod_http2           (B[m x86_64   2.0.26-6.el9_8.1      rhel-9-for-x86_64-appstream-rpms   170 k
+ [1m[32mmod_lua             (B[m x86_64   2.4.62-13.el9_8.5     rhel-9-for-x86_64-appstream-rpms    66 k
+
+Transaction Summary
+==============================================================================================
+Install  12 Packages
+
+2026-08-17T18:39:54+0200 INFO Total download size: 2.3 M
+2026-08-17T18:39:54+0200 INFO Installed size: 6.4 M
+2026-08-17T18:42:04+0200 ERROR Operation aborted.
+2026-08-17T18:42:04+0200 DDEBUG Cleaning up.
+2026-08-17T19:22:28+0200 INFO --- logging initialized ---
+2026-08-17T19:22:28+0200 DDEBUG timer: config: 10 ms
+2026-08-17T19:22:29+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-17T19:22:29+0200 INFO Updating Subscription Management repositories.
+2026-08-17T19:22:33+0200 DEBUG DNF version: 4.10.0
+2026-08-17T19:22:33+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-17T19:22:33+0200 DDEBUG Installroot: /
+2026-08-17T19:22:33+0200 DDEBUG Releasever: 9
+2026-08-17T19:22:33+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-17T19:22:33+0200 DDEBUG Base command: makecache
+2026-08-17T19:22:33+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-17T19:22:34+0200 DEBUG Making cache files for all metadata files.
+2026-08-17T19:22:34+0200 INFO Metadata cache refreshed recently.
+2026-08-17T19:22:34+0200 DDEBUG Cleaning up.
+2026-08-19T18:18:14+0200 INFO --- logging initialized ---
+2026-08-19T18:18:14+0200 DDEBUG timer: config: 19 ms
+2026-08-19T18:18:15+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-19T18:18:15+0200 INFO Updating Subscription Management repositories.
+2026-08-19T18:20:17+0200 DEBUG DNF version: 4.10.0
+2026-08-19T18:20:17+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-19T18:20:17+0200 DDEBUG Installroot: /
+2026-08-19T18:20:17+0200 DDEBUG Releasever: 9
+2026-08-19T18:20:17+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-19T18:20:17+0200 DDEBUG Base command: makecache
+2026-08-19T18:20:17+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-19T18:20:17+0200 DEBUG Making cache files for all metadata files.
+2026-08-19T18:20:17+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-08-19T18:20:17+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-08-19T18:20:17+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-08-19T18:20:17+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-baseos-rpms
+2026-08-19T18:21:14+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Mon 17 Aug 2026 05:16:06 PM EET.
+2026-08-19T18:21:14+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-appstream-rpms
+2026-08-19T18:21:54+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Wed 19 Aug 2026 05:09:20 PM EET.
+2026-08-19T18:21:54+0200 DEBUG repo: downloading from remote: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-08-19T18:21:57+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Tue 18 Aug 2026 08:31:19 PM EET.
+2026-08-19T18:21:57+0200 INFO Last metadata expiration check: 0:00:01 ago on Wed 19 Aug 2026 06:21:56 PM EET.
+2026-08-19T18:21:57+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-08-19T18:21:59+0200 DDEBUG timer: sack setup: 101919 ms
+2026-08-19T18:21:59+0200 DEBUG Completion plugin: Generating completion cache...
+2026-08-19T18:22:01+0200 INFO Metadata cache created.
+2026-08-19T18:22:01+0200 DDEBUG Cleaning up.
+2026-08-19T20:01:15+0200 INFO --- logging initialized ---
+2026-08-19T20:01:15+0200 DDEBUG timer: config: 8 ms
+2026-08-19T20:01:16+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-19T20:01:16+0200 INFO Updating Subscription Management repositories.
+2026-08-19T20:01:21+0200 DEBUG DNF version: 4.10.0
+2026-08-19T20:01:21+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-19T20:01:21+0200 DDEBUG Installroot: /
+2026-08-19T20:01:21+0200 DDEBUG Releasever: 9
+2026-08-19T20:01:21+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-19T20:01:21+0200 DDEBUG Base command: makecache
+2026-08-19T20:01:21+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-19T20:01:22+0200 DEBUG Making cache files for all metadata files.
+2026-08-19T20:01:22+0200 INFO Metadata cache refreshed recently.
+2026-08-19T20:01:22+0200 DDEBUG Cleaning up.
+2026-08-24T18:43:05+0200 INFO --- logging initialized ---
+2026-08-24T18:43:05+0200 DDEBUG timer: config: 8 ms
+2026-08-24T18:43:06+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-24T18:43:06+0200 INFO Updating Subscription Management repositories.
+2026-08-24T18:43:11+0200 DEBUG DNF version: 4.10.0
+2026-08-24T18:43:11+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-24T18:43:11+0200 DDEBUG Installroot: /
+2026-08-24T18:43:11+0200 DDEBUG Releasever: 9
+2026-08-24T18:43:11+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-24T18:43:11+0200 DDEBUG Base command: makecache
+2026-08-24T18:43:11+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-24T18:43:12+0200 DEBUG Making cache files for all metadata files.
+2026-08-24T18:43:12+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-08-24T18:43:12+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-08-24T18:43:12+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-08-24T18:43:12+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-baseos-rpms', mismatched repomd.
+2026-08-24T18:43:12+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-baseos-rpms
+2026-08-24T18:44:51+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Mon 24 Aug 2026 02:52:27 PM EET.
+2026-08-24T18:44:52+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-appstream-rpms', mismatched repomd.
+2026-08-24T18:44:52+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-appstream-rpms
+2026-08-24T18:46:41+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Mon 24 Aug 2026 06:04:45 PM EET.
+2026-08-24T18:46:42+0200 DEBUG reviving: failed for 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms', mismatched repomd.
+2026-08-24T18:46:42+0200 DEBUG repo: downloading from remote: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-08-24T18:46:51+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Mon 24 Aug 2026 06:23:54 PM EET.
+2026-08-24T18:46:51+0200 INFO Last metadata expiration check: 0:00:07 ago on Mon 24 Aug 2026 06:46:44 PM EET.
+2026-08-24T18:46:51+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-08-24T18:47:01+0200 DDEBUG timer: sack setup: 229794 ms
+2026-08-24T18:47:01+0200 DEBUG Completion plugin: Generating completion cache...
+2026-08-24T18:47:03+0200 INFO Metadata cache created.
+2026-08-24T18:47:03+0200 DDEBUG Cleaning up.
+2026-08-24T20:04:05+0200 INFO --- logging initialized ---
+2026-08-24T20:04:05+0200 DDEBUG timer: config: 4 ms
+2026-08-24T20:04:06+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-24T20:04:06+0200 INFO Updating Subscription Management repositories.
+2026-08-24T20:04:11+0200 DEBUG DNF version: 4.10.0
+2026-08-24T20:04:11+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-24T20:04:11+0200 DDEBUG Installroot: /
+2026-08-24T20:04:11+0200 DDEBUG Releasever: 9
+2026-08-24T20:04:11+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-24T20:04:11+0200 DDEBUG Base command: makecache
+2026-08-24T20:04:11+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-24T20:04:11+0200 DEBUG Making cache files for all metadata files.
+2026-08-24T20:04:11+0200 INFO Metadata cache refreshed recently.
+2026-08-24T20:04:11+0200 DDEBUG Cleaning up.
+2026-08-26T18:50:29+0200 INFO --- logging initialized ---
+2026-08-26T18:50:29+0200 DDEBUG timer: config: 8 ms
+2026-08-26T18:50:29+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-26T18:50:29+0200 INFO Updating Subscription Management repositories.
+2026-08-26T18:50:35+0200 DEBUG DNF version: 4.10.0
+2026-08-26T18:50:35+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-26T18:50:35+0200 DDEBUG Installroot: /
+2026-08-26T18:50:35+0200 DDEBUG Releasever: 9
+2026-08-26T18:50:35+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-26T18:50:35+0200 DDEBUG Base command: makecache
+2026-08-26T18:50:35+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-26T18:50:35+0200 DEBUG Making cache files for all metadata files.
+2026-08-26T18:50:35+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-08-26T18:50:35+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-08-26T18:50:35+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-08-26T18:50:36+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-baseos-rpms', mismatched repomd.
+2026-08-26T18:50:36+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-baseos-rpms
+2026-08-26T18:52:20+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Wed 26 Aug 2026 12:49:27 PM EET.
+2026-08-26T18:52:21+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-appstream-rpms', mismatched repomd.
+2026-08-26T18:52:21+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-appstream-rpms
+2026-08-26T18:54:07+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Wed 26 Aug 2026 03:21:55 PM EET.
+2026-08-26T18:54:08+0200 DEBUG reviving: failed for 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms', mismatched repomd.
+2026-08-26T18:54:08+0200 DEBUG repo: downloading from remote: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-08-26T18:54:16+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Wed 26 Aug 2026 02:32:41 AM EET.
+2026-08-26T18:54:16+0200 INFO Last metadata expiration check: 0:00:06 ago on Wed 26 Aug 2026 06:54:10 PM EET.
+2026-08-26T18:54:16+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-08-26T18:54:27+0200 DDEBUG timer: sack setup: 231553 ms
+2026-08-26T18:54:27+0200 DEBUG Completion plugin: Generating completion cache...
+2026-08-26T18:54:28+0200 INFO Metadata cache created.
+2026-08-26T18:54:28+0200 DDEBUG Cleaning up.
+2026-08-26T20:13:39+0200 INFO --- logging initialized ---
+2026-08-26T20:13:39+0200 DDEBUG timer: config: 7 ms
+2026-08-26T20:13:39+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-26T20:13:39+0200 INFO Updating Subscription Management repositories.
+2026-08-26T20:13:44+0200 DEBUG DNF version: 4.10.0
+2026-08-26T20:13:44+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-26T20:13:44+0200 DDEBUG Installroot: /
+2026-08-26T20:13:44+0200 DDEBUG Releasever: 9
+2026-08-26T20:13:44+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-26T20:13:44+0200 DDEBUG Base command: makecache
+2026-08-26T20:13:44+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-26T20:13:45+0200 DEBUG Making cache files for all metadata files.
+2026-08-26T20:13:45+0200 INFO Metadata cache refreshed recently.
+2026-08-26T20:13:45+0200 DDEBUG Cleaning up.
+2026-08-26T21:35:08+0200 INFO --- logging initialized ---
+2026-08-26T21:35:08+0200 DDEBUG timer: config: 14 ms
+2026-08-26T21:35:08+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-26T21:35:08+0200 INFO Updating Subscription Management repositories.
+2026-08-26T21:35:13+0200 DEBUG DNF version: 4.10.0
+2026-08-26T21:35:13+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-26T21:35:13+0200 DDEBUG Installroot: /
+2026-08-26T21:35:13+0200 DDEBUG Releasever: 9
+2026-08-26T21:35:13+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-26T21:35:13+0200 DDEBUG Base command: makecache
+2026-08-26T21:35:13+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-26T21:35:14+0200 DEBUG Making cache files for all metadata files.
+2026-08-26T21:35:14+0200 INFO Metadata cache refreshed recently.
+2026-08-26T21:35:14+0200 DDEBUG Cleaning up.
+2026-08-31T17:45:51+0200 INFO --- logging initialized ---
+2026-08-31T17:45:51+0200 DDEBUG timer: config: 25 ms
+2026-08-31T17:45:52+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-31T17:45:52+0200 INFO Updating Subscription Management repositories.
+2026-08-31T17:45:58+0200 DEBUG DNF version: 4.10.0
+2026-08-31T17:45:58+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-31T17:45:58+0200 DDEBUG Installroot: /
+2026-08-31T17:45:58+0200 DDEBUG Releasever: 9
+2026-08-31T17:45:58+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-31T17:45:58+0200 DDEBUG Base command: makecache
+2026-08-31T17:45:58+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-31T17:46:00+0200 DEBUG Making cache files for all metadata files.
+2026-08-31T17:46:00+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-08-31T17:46:00+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-08-31T17:46:00+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-08-31T17:46:00+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-baseos-rpms', mismatched repomd.
+2026-08-31T17:46:00+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-baseos-rpms
+2026-08-31T17:47:49+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Mon 31 Aug 2026 04:36:51 PM EET.
+2026-08-31T17:47:50+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-appstream-rpms', mismatched repomd.
+2026-08-31T17:47:50+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-appstream-rpms
+2026-08-31T17:48:43+0200 DEBUG error: Curl error (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/313dfbac2970976e71798162433dfca4f3d2dd29de7d65c1a8c78468c99f229a-filelists.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds] (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/313dfbac2970976e71798162433dfca4f3d2dd29de7d65c1a8c78468c99f229a-filelists.xml.gz).
+2026-08-31T17:50:27+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Mon 31 Aug 2026 02:58:43 PM EET.
+2026-08-31T17:50:28+0200 DEBUG reviving: 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms' can be revived - repomd matches.
+2026-08-31T17:50:28+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Wed 26 Aug 2026 02:32:41 AM EET.
+2026-08-31T17:50:28+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-08-31T17:50:37+0200 DDEBUG timer: sack setup: 276855 ms
+2026-08-31T17:50:37+0200 DEBUG Completion plugin: Generating completion cache...
+2026-08-31T17:50:38+0200 INFO Metadata cache created.
+2026-08-31T17:50:38+0200 DDEBUG Cleaning up.
+2026-08-31T19:27:50+0200 INFO --- logging initialized ---
+2026-08-31T19:27:50+0200 DDEBUG timer: config: 7 ms
+2026-08-31T19:27:51+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-31T19:27:51+0200 INFO Updating Subscription Management repositories.
+2026-08-31T19:28:05+0200 INFO 
+This system is registered with an entitlement server, but is not receiving updates. You can use subscription-manager to assign subscriptions.
+
+2026-08-31T19:28:05+0200 DEBUG DNF version: 4.10.0
+2026-08-31T19:28:05+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-31T19:28:05+0200 DDEBUG Installroot: /
+2026-08-31T19:28:05+0200 DDEBUG Releasever: 9
+2026-08-31T19:28:05+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-31T19:28:05+0200 DDEBUG Base command: makecache
+2026-08-31T19:28:05+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-31T19:28:06+0200 DEBUG Making cache files for all metadata files.
+2026-08-31T19:28:06+0200 INFO Metadata cache refreshed recently.
+2026-08-31T19:28:06+0200 DDEBUG Cleaning up.
+2026-08-31T20:30:50+0200 INFO --- logging initialized ---
+2026-08-31T20:30:50+0200 DDEBUG timer: config: 11 ms
+2026-08-31T20:30:51+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-08-31T20:30:51+0200 INFO Updating Subscription Management repositories.
+2026-08-31T20:30:56+0200 DEBUG DNF version: 4.10.0
+2026-08-31T20:30:56+0200 DDEBUG Command: dnf makecache --timer 
+2026-08-31T20:30:56+0200 DDEBUG Installroot: /
+2026-08-31T20:30:56+0200 DDEBUG Releasever: 9
+2026-08-31T20:30:56+0200 DEBUG cachedir: /var/cache/dnf
+2026-08-31T20:30:56+0200 DDEBUG Base command: makecache
+2026-08-31T20:30:56+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-08-31T20:30:56+0200 DEBUG Making cache files for all metadata files.
+2026-08-31T20:30:56+0200 INFO Metadata cache refreshed recently.
+2026-08-31T20:30:56+0200 DDEBUG Cleaning up.
+2026-09-02T18:57:51+0200 INFO --- logging initialized ---
+2026-09-02T18:57:51+0200 DDEBUG timer: config: 10 ms
+2026-09-02T18:57:52+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-09-02T18:57:52+0200 INFO Updating Subscription Management repositories.
+2026-09-02T18:57:57+0200 DEBUG DNF version: 4.10.0
+2026-09-02T18:57:57+0200 DDEBUG Command: dnf makecache --timer 
+2026-09-02T18:57:57+0200 DDEBUG Installroot: /
+2026-09-02T18:57:57+0200 DDEBUG Releasever: 9
+2026-09-02T18:57:57+0200 DEBUG cachedir: /var/cache/dnf
+2026-09-02T18:57:57+0200 DDEBUG Base command: makecache
+2026-09-02T18:57:57+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-09-02T18:57:58+0200 DEBUG Making cache files for all metadata files.
+2026-09-02T18:57:58+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-09-02T18:57:58+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-09-02T18:57:58+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-09-02T18:57:59+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-baseos-rpms', mismatched repomd.
+2026-09-02T18:57:59+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-baseos-rpms
+2026-09-02T18:59:39+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Wed 02 Sep 2026 03:35:23 PM EET.
+2026-09-02T18:59:40+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-appstream-rpms', mismatched repomd.
+2026-09-02T18:59:40+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-appstream-rpms
+2026-09-02T19:01:25+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Wed 02 Sep 2026 08:07:38 AM EET.
+2026-09-02T19:01:26+0200 DEBUG reviving: failed for 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms', mismatched repomd.
+2026-09-02T19:01:26+0200 DEBUG repo: downloading from remote: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-09-02T19:01:35+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Tue 01 Sep 2026 01:26:46 AM EET.
+2026-09-02T19:01:35+0200 INFO Last metadata expiration check: 0:00:07 ago on Wed 02 Sep 2026 07:01:28 PM EET.
+2026-09-02T19:01:35+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-09-02T19:01:44+0200 DDEBUG timer: sack setup: 225884 ms
+2026-09-02T19:01:44+0200 DEBUG Completion plugin: Generating completion cache...
+2026-09-02T19:01:45+0200 INFO Metadata cache created.
+2026-09-02T19:01:45+0200 DDEBUG Cleaning up.
+2026-09-02T20:24:36+0200 INFO --- logging initialized ---
+2026-09-02T20:24:36+0200 DDEBUG timer: config: 30 ms
+2026-09-02T20:24:37+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-09-02T20:24:37+0200 INFO Updating Subscription Management repositories.
+2026-09-02T20:24:41+0200 DEBUG DNF version: 4.10.0
+2026-09-02T20:24:41+0200 DDEBUG Command: dnf makecache --timer 
+2026-09-02T20:24:41+0200 DDEBUG Installroot: /
+2026-09-02T20:24:41+0200 DDEBUG Releasever: 9
+2026-09-02T20:24:41+0200 DEBUG cachedir: /var/cache/dnf
+2026-09-02T20:24:41+0200 DDEBUG Base command: makecache
+2026-09-02T20:24:41+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-09-02T20:24:42+0200 DEBUG Making cache files for all metadata files.
+2026-09-02T20:24:42+0200 INFO Metadata cache refreshed recently.
+2026-09-02T20:24:42+0200 DDEBUG Cleaning up.
+2026-09-02T22:43:25+0200 INFO --- logging initialized ---
+2026-09-02T22:43:25+0200 DDEBUG timer: config: 9 ms
+2026-09-02T22:43:26+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-09-02T22:43:26+0200 INFO Updating Subscription Management repositories.
+2026-09-02T22:43:30+0200 DEBUG DNF version: 4.10.0
+2026-09-02T22:43:30+0200 DDEBUG Command: dnf makecache --timer 
+2026-09-02T22:43:30+0200 DDEBUG Installroot: /
+2026-09-02T22:43:30+0200 DDEBUG Releasever: 9
+2026-09-02T22:43:30+0200 DEBUG cachedir: /var/cache/dnf
+2026-09-02T22:43:30+0200 DDEBUG Base command: makecache
+2026-09-02T22:43:30+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-09-02T22:43:31+0200 DEBUG Making cache files for all metadata files.
+2026-09-02T22:43:31+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-09-02T22:43:31+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-09-02T22:43:31+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-09-02T22:43:32+0200 DEBUG reviving: 'rhel-9-for-x86_64-baseos-rpms' can be revived - repomd matches.
+2026-09-02T22:43:34+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Wed 02 Sep 2026 03:35:23 PM EET.
+2026-09-02T22:43:35+0200 DEBUG reviving: 'rhel-9-for-x86_64-appstream-rpms' can be revived - repomd matches.
+2026-09-02T22:43:37+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Wed 02 Sep 2026 08:07:38 AM EET.
+2026-09-02T22:43:38+0200 DEBUG reviving: 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms' can be revived - repomd matches.
+2026-09-02T22:43:38+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Tue 01 Sep 2026 01:26:46 AM EET.
+2026-09-02T22:43:38+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-09-02T22:43:41+0200 DDEBUG timer: sack setup: 9727 ms
+2026-09-02T22:43:41+0200 INFO Metadata cache created.
+2026-09-02T22:43:41+0200 DDEBUG Cleaning up.
+2026-09-03T00:17:14+0200 INFO --- logging initialized ---
+2026-09-03T00:17:14+0200 DDEBUG timer: config: 6 ms
+2026-09-03T00:17:14+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-09-03T00:17:14+0200 INFO Updating Subscription Management repositories.
+2026-09-03T00:17:19+0200 DEBUG DNF version: 4.10.0
+2026-09-03T00:17:19+0200 DDEBUG Command: dnf makecache --timer 
+2026-09-03T00:17:19+0200 DDEBUG Installroot: /
+2026-09-03T00:17:19+0200 DDEBUG Releasever: 9
+2026-09-03T00:17:19+0200 DEBUG cachedir: /var/cache/dnf
+2026-09-03T00:17:19+0200 DDEBUG Base command: makecache
+2026-09-03T00:17:19+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-09-03T00:17:20+0200 DEBUG Making cache files for all metadata files.
+2026-09-03T00:17:20+0200 INFO Metadata cache refreshed recently.
+2026-09-03T00:17:20+0200 DDEBUG Cleaning up.
+2026-09-11T16:38:01+0200 INFO --- logging initialized ---
+2026-09-11T16:38:01+0200 DDEBUG timer: config: 7 ms
+2026-09-11T16:38:01+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-09-11T16:38:01+0200 INFO Updating Subscription Management repositories.
+2026-09-11T16:38:06+0200 DEBUG DNF version: 4.10.0
+2026-09-11T16:38:06+0200 DDEBUG Command: dnf makecache --timer 
+2026-09-11T16:38:06+0200 DDEBUG Installroot: /
+2026-09-11T16:38:06+0200 DDEBUG Releasever: 9
+2026-09-11T16:38:06+0200 DEBUG cachedir: /var/cache/dnf
+2026-09-11T16:38:06+0200 DDEBUG Base command: makecache
+2026-09-11T16:38:06+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-09-11T16:38:07+0200 DEBUG Making cache files for all metadata files.
+2026-09-11T16:38:09+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-09-11T16:38:09+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-09-11T16:38:09+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-09-11T16:38:10+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-baseos-rpms', mismatched repomd.
+2026-09-11T16:38:10+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-baseos-rpms
+2026-09-11T16:41:15+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Fri 11 Sep 2026 10:37:52 AM EET.
+2026-09-11T16:41:16+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-appstream-rpms', mismatched repomd.
+2026-09-11T16:41:16+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-appstream-rpms
+2026-09-11T16:43:45+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Fri 11 Sep 2026 10:54:17 AM EET.
+2026-09-11T16:43:46+0200 DEBUG reviving: failed for 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms', mismatched repomd.
+2026-09-11T16:43:46+0200 DEBUG repo: downloading from remote: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-09-11T16:43:56+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Tue 08 Sep 2026 03:45:52 PM EET.
+2026-09-11T16:43:56+0200 INFO Last metadata expiration check: 0:00:06 ago on Fri 11 Sep 2026 04:43:50 PM EET.
+2026-09-11T16:43:56+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-09-11T16:44:06+0200 DDEBUG timer: sack setup: 357283 ms
+2026-09-11T16:44:06+0200 DEBUG Completion plugin: Generating completion cache...
+2026-09-11T16:44:07+0200 INFO Metadata cache created.
+2026-09-11T16:44:07+0200 DDEBUG Cleaning up.
+2026-09-11T18:20:10+0200 INFO --- logging initialized ---
+2026-09-11T18:20:10+0200 DDEBUG timer: config: 7 ms
+2026-09-11T18:20:11+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-09-11T18:20:11+0200 INFO Updating Subscription Management repositories.
+2026-09-11T18:20:16+0200 DEBUG DNF version: 4.10.0
+2026-09-11T18:20:16+0200 DDEBUG Command: dnf makecache --timer 
+2026-09-11T18:20:16+0200 DDEBUG Installroot: /
+2026-09-11T18:20:16+0200 DDEBUG Releasever: 9
+2026-09-11T18:20:16+0200 DEBUG cachedir: /var/cache/dnf
+2026-09-11T18:20:16+0200 DDEBUG Base command: makecache
+2026-09-11T18:20:16+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-09-11T18:20:16+0200 DEBUG Making cache files for all metadata files.
+2026-09-11T18:20:16+0200 INFO Metadata cache refreshed recently.
+2026-09-11T18:20:16+0200 DDEBUG Cleaning up.
+2026-09-14T17:30:11+0200 INFO --- logging initialized ---
+2026-09-14T17:30:11+0200 DDEBUG timer: config: 5 ms
+2026-09-14T17:30:11+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-09-14T17:30:11+0200 INFO Updating Subscription Management repositories.
+2026-09-14T17:30:13+0200 DEBUG DNF version: 4.10.0
+2026-09-14T17:30:13+0200 DDEBUG Command: dnf makecache --timer 
+2026-09-14T17:30:13+0200 DDEBUG Installroot: /
+2026-09-14T17:30:13+0200 DDEBUG Releasever: 9
+2026-09-14T17:30:13+0200 DEBUG cachedir: /var/cache/dnf
+2026-09-14T17:30:13+0200 DDEBUG Base command: makecache
+2026-09-14T17:30:13+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-09-14T17:30:13+0200 DEBUG Making cache files for all metadata files.
+2026-09-14T17:30:13+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-09-14T17:30:13+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-09-14T17:30:13+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-09-14T17:30:14+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-baseos-rpms', mismatched repomd.
+2026-09-14T17:30:14+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-baseos-rpms
+2026-09-14T17:31:19+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Mon 14 Sep 2026 09:50:54 AM EET.
+2026-09-14T17:31:19+0200 DEBUG reviving: failed for 'rhel-9-for-x86_64-appstream-rpms', mismatched repomd.
+2026-09-14T17:31:19+0200 DEBUG repo: downloading from remote: rhel-9-for-x86_64-appstream-rpms
+2026-09-14T17:32:20+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Mon 14 Sep 2026 03:22:50 PM EET.
+2026-09-14T17:32:21+0200 DEBUG reviving: failed for 'ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms', mismatched repomd.
+2026-09-14T17:32:21+0200 DEBUG repo: downloading from remote: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-09-14T17:32:26+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Fri 11 Sep 2026 09:41:09 PM EET.
+2026-09-14T17:32:26+0200 INFO Last metadata expiration check: 0:00:03 ago on Mon 14 Sep 2026 05:32:23 PM EET.
+2026-09-14T17:32:26+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-09-14T17:32:28+0200 DDEBUG timer: sack setup: 134921 ms
+2026-09-14T17:32:28+0200 DEBUG Completion plugin: Generating completion cache...
+2026-09-14T17:32:29+0200 INFO Metadata cache created.
+2026-09-14T17:32:29+0200 DDEBUG Cleaning up.
+2026-09-14T18:44:01+0200 INFO --- logging initialized ---
+2026-09-14T18:44:01+0200 DDEBUG timer: config: 2 ms
+2026-09-14T18:44:01+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-09-14T18:44:01+0200 INFO Updating Subscription Management repositories.
+2026-09-14T18:44:03+0200 DEBUG DNF version: 4.10.0
+2026-09-14T18:44:03+0200 DDEBUG Command: dnf makecache --timer 
+2026-09-14T18:44:03+0200 DDEBUG Installroot: /
+2026-09-14T18:44:03+0200 DDEBUG Releasever: 9
+2026-09-14T18:44:03+0200 DEBUG cachedir: /var/cache/dnf
+2026-09-14T18:44:03+0200 DDEBUG Base command: makecache
+2026-09-14T18:44:03+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-09-14T18:44:03+0200 DEBUG Making cache files for all metadata files.
+2026-09-14T18:44:03+0200 INFO Metadata cache refreshed recently.
+2026-09-14T18:44:03+0200 DDEBUG Cleaning up.
+2026-09-14T19:56:01+0200 INFO --- logging initialized ---
+2026-09-14T19:56:01+0200 DDEBUG timer: config: 17 ms
+2026-09-14T19:56:01+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-09-14T19:56:01+0200 INFO Updating Subscription Management repositories.
+2026-09-14T19:56:03+0200 DEBUG DNF version: 4.10.0
+2026-09-14T19:56:03+0200 DDEBUG Command: dnf makecache --timer 
+2026-09-14T19:56:03+0200 DDEBUG Installroot: /
+2026-09-14T19:56:03+0200 DDEBUG Releasever: 9
+2026-09-14T19:56:03+0200 DEBUG cachedir: /var/cache/dnf
+2026-09-14T19:56:03+0200 DDEBUG Base command: makecache
+2026-09-14T19:56:03+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-09-14T19:56:03+0200 DEBUG Making cache files for all metadata files.
+2026-09-14T19:56:03+0200 INFO Metadata cache refreshed recently.
+2026-09-14T19:56:03+0200 DDEBUG Cleaning up.
+2026-11-26T20:59:00+0200 INFO --- logging initialized ---
+2026-11-26T20:59:00+0200 DDEBUG timer: config: 41 ms
+2026-11-26T20:59:01+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-11-26T20:59:01+0200 INFO Updating Subscription Management repositories.
+2026-11-26T20:59:06+0200 INFO 
+This system is registered with an entitlement server, but is not receiving updates. You can use subscription-manager to assign subscriptions.
+
+2026-11-26T20:59:06+0200 DEBUG DNF version: 4.10.0
+2026-11-26T20:59:06+0200 DDEBUG Command: dnf install podman -y 
+2026-11-26T20:59:06+0200 DDEBUG Installroot: /
+2026-11-26T20:59:06+0200 DDEBUG Releasever: 9
+2026-11-26T20:59:06+0200 DEBUG cachedir: /var/cache/dnf
+2026-11-26T20:59:06+0200 DDEBUG Base command: install
+2026-11-26T20:59:06+0200 DDEBUG Extra commands: ['install', 'podman', '-y']
+2026-11-26T20:59:07+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-11-26T20:59:08+0200 DEBUG error: Status code: 403 for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml (IP: 23.40.244.92) (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml).
+2026-11-26T20:59:08+0200 DEBUG error: Status code: 403 for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml (IP: 23.40.244.92) (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml).
+2026-11-26T20:59:08+0200 DEBUG error: Status code: 403 for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml (IP: 23.40.244.92) (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml).
+2026-11-26T20:59:08+0200 DEBUG error: Status code: 403 for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml (IP: 23.40.244.92) (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml).
+2026-11-26T20:59:08+0200 WARNING Errors during downloading metadata for repository 'rhel-9-for-x86_64-baseos-rpms':
+  - Status code: 403 for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml (IP: 23.40.244.92)
+2026-11-26T20:59:08+0200 DDEBUG Cleaning up.
+2026-11-26T20:59:08+0200 SUBDEBUG 
+Traceback (most recent call last):
+  File "/usr/lib/python3.9/site-packages/dnf/repo.py", line 573, in load
+    ret = self._repo.load()
+  File "/usr/lib64/python3.9/site-packages/libdnf/repo.py", line 331, in load
+    return _repo.Repo_load(self)
+libdnf._error.Error: Failed to download metadata for repo 'rhel-9-for-x86_64-baseos-rpms': Cannot download repomd.xml: Cannot download repodata/repomd.xml: All mirrors were tried
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 67, in main
+    return _main(base, args, cli_class, option_parser_class)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 106, in _main
+    return cli_run(cli, base)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 122, in cli_run
+    cli.run()
+  File "/usr/lib/python3.9/site-packages/dnf/cli/cli.py", line 1038, in run
+    self._process_demands()
+  File "/usr/lib/python3.9/site-packages/dnf/cli/cli.py", line 739, in _process_demands
+    self.base.fill_sack(
+  File "/usr/lib/python3.9/site-packages/dnf/base.py", line 399, in fill_sack
+    self._add_repo_to_sack(r)
+  File "/usr/lib/python3.9/site-packages/dnf/base.py", line 139, in _add_repo_to_sack
+    repo.load()
+  File "/usr/lib/python3.9/site-packages/dnf/repo.py", line 580, in load
+    raise dnf.exceptions.RepoError(str(e))
+dnf.exceptions.RepoError: Failed to download metadata for repo 'rhel-9-for-x86_64-baseos-rpms': Cannot download repomd.xml: Cannot download repodata/repomd.xml: All mirrors were tried
+2026-11-26T20:59:08+0200 CRITICAL Error: Failed to download metadata for repo 'rhel-9-for-x86_64-baseos-rpms': Cannot download repomd.xml: Cannot download repodata/repomd.xml: All mirrors were tried
+2026-11-26T21:00:17+0200 INFO --- logging initialized ---
+2026-11-26T21:00:17+0200 DDEBUG timer: config: 7 ms
+2026-11-26T21:00:17+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-11-26T21:00:17+0200 INFO Updating Subscription Management repositories.
+2026-11-26T21:00:22+0200 INFO 
+This system is registered with an entitlement server, but is not receiving updates. You can use subscription-manager to assign subscriptions.
+
+2026-11-26T21:00:22+0200 DEBUG DNF version: 4.10.0
+2026-11-26T21:00:22+0200 DDEBUG Command: dnf search ansible-navigator 
+2026-11-26T21:00:22+0200 DDEBUG Installroot: /
+2026-11-26T21:00:22+0200 DDEBUG Releasever: 9
+2026-11-26T21:00:22+0200 DEBUG cachedir: /var/cache/dnf
+2026-11-26T21:00:22+0200 DDEBUG Base command: search
+2026-11-26T21:00:22+0200 DDEBUG Extra commands: ['search', 'ansible-navigator']
+2026-11-26T21:00:23+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-11-26T21:00:23+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-baseos-rpms
+2026-11-26T21:00:24+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Mon 14 Sep 2026 09:50:54 AM EET.
+2026-11-26T21:00:24+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-appstream-rpms
+2026-11-26T21:00:26+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Mon 14 Sep 2026 03:22:50 PM EET.
+2026-11-26T21:00:26+0200 DEBUG repo: using cache for: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-11-26T21:00:26+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Fri 11 Sep 2026 09:41:09 PM EET.
+2026-11-26T21:00:26+0200 INFO Last metadata expiration check: 73 days, 3:28:03 ago on Mon 14 Sep 2026 05:32:23 PM EET.
+2026-11-26T21:00:29+0200 DDEBUG timer: sack setup: 6774 ms
+2026-11-26T21:00:29+0200 DEBUG Searching Packages: 
+2026-11-26T21:00:29+0200 DDEBUG Cleaning up.
+2026-11-26T21:00:44+0200 INFO --- logging initialized ---
+2026-11-26T21:00:44+0200 DDEBUG timer: config: 6 ms
+2026-11-26T21:00:45+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-11-26T21:00:45+0200 INFO Updating Subscription Management repositories.
+2026-11-26T21:00:49+0200 INFO 
+This system is registered with an entitlement server, but is not receiving updates. You can use subscription-manager to assign subscriptions.
+
+2026-11-26T21:00:49+0200 DEBUG DNF version: 4.10.0
+2026-11-26T21:00:49+0200 DDEBUG Command: dnf search podman 
+2026-11-26T21:00:49+0200 DDEBUG Installroot: /
+2026-11-26T21:00:49+0200 DDEBUG Releasever: 9
+2026-11-26T21:00:49+0200 DEBUG cachedir: /var/cache/dnf
+2026-11-26T21:00:49+0200 DDEBUG Base command: search
+2026-11-26T21:00:49+0200 DDEBUG Extra commands: ['search', 'podman']
+2026-11-26T21:00:50+0200 DEBUG User-Agent: constructed: 'libdnf (Red Hat Enterprise Linux 9.0; generic; Linux.x86_64)'
+2026-11-26T21:00:50+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-baseos-rpms
+2026-11-26T21:00:51+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: using metadata from Mon 14 Sep 2026 09:50:54 AM EET.
+2026-11-26T21:00:51+0200 DEBUG repo: using cache for: rhel-9-for-x86_64-appstream-rpms
+2026-11-26T21:00:51+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: using metadata from Mon 14 Sep 2026 03:22:50 PM EET.
+2026-11-26T21:00:51+0200 DEBUG repo: using cache for: ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms
+2026-11-26T21:00:51+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: using metadata from Fri 11 Sep 2026 09:41:09 PM EET.
+2026-11-26T21:00:55+0200 DDEBUG timer: sack setup: 5409 ms
+2026-11-26T21:00:55+0200 DEBUG Searching Packages: 
+2026-11-26T21:00:55+0200 DDEBUG Cleaning up.
+2026-11-28T19:31:44+0200 INFO --- logging initialized ---
+2026-11-28T19:31:44+0200 DDEBUG timer: config: 47 ms
+2026-11-28T19:31:44+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-11-28T19:31:44+0200 INFO Updating Subscription Management repositories.
+2026-11-28T19:32:14+0200 INFO 
+This system is registered with an entitlement server, but is not receiving updates. You can use subscription-manager to assign subscriptions.
+
+2026-11-28T19:32:14+0200 DEBUG DNF version: 4.10.0
+2026-11-28T19:32:14+0200 DDEBUG Command: dnf makecache --timer 
+2026-11-28T19:32:14+0200 DDEBUG Installroot: /
+2026-11-28T19:32:14+0200 DDEBUG Releasever: 9
+2026-11-28T19:32:14+0200 DEBUG cachedir: /var/cache/dnf
+2026-11-28T19:32:14+0200 DDEBUG Base command: makecache
+2026-11-28T19:32:14+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-11-28T19:32:14+0200 DEBUG Making cache files for all metadata files.
+2026-11-28T19:32:14+0200 DEBUG rhel-9-for-x86_64-baseos-rpms: has expired and will be refreshed.
+2026-11-28T19:32:14+0200 DEBUG rhel-9-for-x86_64-appstream-rpms: has expired and will be refreshed.
+2026-11-28T19:32:14+0200 DEBUG ansible-automation-platform-2.6-for-rhel-9-x86_64-rpms: has expired and will be refreshed.
+2026-11-28T19:32:26+0200 DEBUG error: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com] (https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml).
+2026-11-28T19:32:26+0200 WARNING Errors during downloading metadata for repository 'rhel-9-for-x86_64-baseos-rpms':
+  - Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-11-28T19:32:26+0200 DDEBUG Cleaning up.
+2026-11-28T19:32:26+0200 SUBDEBUG 
+Traceback (most recent call last):
+  File "/usr/lib/python3.9/site-packages/dnf/repo.py", line 573, in load
+    ret = self._repo.load()
+  File "/usr/lib64/python3.9/site-packages/libdnf/repo.py", line 331, in load
+    return _repo.Repo_load(self)
+libdnf._error.Error: Failed to download metadata for repo 'rhel-9-for-x86_64-baseos-rpms': Cannot download repomd.xml: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 67, in main
+    return _main(base, args, cli_class, option_parser_class)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 106, in _main
+    return cli_run(cli, base)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 122, in cli_run
+    cli.run()
+  File "/usr/lib/python3.9/site-packages/dnf/cli/cli.py", line 1055, in run
+    return self.command.run()
+  File "/usr/lib/python3.9/site-packages/dnf/cli/commands/makecache.py", line 50, in run
+    return self.base.update_cache(timer)
+  File "/usr/lib/python3.9/site-packages/dnf/base.py", line 370, in update_cache
+    self.fill_sack(load_system_repo=False, load_available_repos=True)  # performs the md sync
+  File "/usr/lib/python3.9/site-packages/dnf/base.py", line 399, in fill_sack
+    self._add_repo_to_sack(r)
+  File "/usr/lib/python3.9/site-packages/dnf/base.py", line 139, in _add_repo_to_sack
+    repo.load()
+  File "/usr/lib/python3.9/site-packages/dnf/repo.py", line 580, in load
+    raise dnf.exceptions.RepoError(str(e))
+dnf.exceptions.RepoError: Failed to download metadata for repo 'rhel-9-for-x86_64-baseos-rpms': Cannot download repomd.xml: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-11-28T19:32:26+0200 CRITICAL Error: Failed to download metadata for repo 'rhel-9-for-x86_64-baseos-rpms': Cannot download repomd.xml: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-12-03T20:23:52+0200 INFO --- logging initialized ---
+2026-12-03T20:23:52+0200 DDEBUG timer: config: 11 ms
+2026-12-03T20:23:53+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-12-03T20:23:53+0200 INFO Updating Subscription Management repositories.
+2026-12-03T20:23:53+0200 INFO Unable to read consumer identity
+2026-12-03T20:23:53+0200 INFO 
+This system is not registered with an entitlement server. You can use subscription-manager to register.
+
+2026-12-03T20:23:53+0200 DEBUG DNF version: 4.10.0
+2026-12-03T20:23:53+0200 DDEBUG Command: dnf makecache --timer 
+2026-12-03T20:23:53+0200 DDEBUG Installroot: /
+2026-12-03T20:23:53+0200 DDEBUG Releasever: 9
+2026-12-03T20:23:53+0200 DEBUG cachedir: /var/cache/dnf
+2026-12-03T20:23:53+0200 DDEBUG Base command: makecache
+2026-12-03T20:23:53+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-12-03T20:23:53+0200 DEBUG Making cache files for all metadata files.
+2026-12-03T20:23:53+0200 INFO There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-03T20:23:53+0200 DDEBUG Cleaning up.
+2026-12-03T20:25:36+0200 INFO --- logging initialized ---
+2026-12-03T20:25:36+0200 DDEBUG timer: config: 31 ms
+2026-12-03T20:25:37+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-12-03T20:25:37+0200 INFO Updating Subscription Management repositories.
+2026-12-03T20:25:37+0200 INFO Unable to read consumer identity
+2026-12-03T20:25:37+0200 INFO 
+This system is not registered with an entitlement server. You can use subscription-manager to register.
+
+2026-12-03T20:25:37+0200 DEBUG YUM version: 4.10.0
+2026-12-03T20:25:37+0200 DDEBUG Command: yum repolist 
+2026-12-03T20:25:37+0200 DDEBUG Installroot: /
+2026-12-03T20:25:37+0200 DDEBUG Releasever: 9
+2026-12-03T20:25:37+0200 DEBUG cachedir: /var/cache/dnf
+2026-12-03T20:25:37+0200 DDEBUG Base command: repolist
+2026-12-03T20:25:37+0200 DDEBUG Extra commands: ['repolist']
+2026-12-03T20:25:37+0200 WARNING No repositories available
+2026-12-03T20:25:37+0200 DDEBUG Cleaning up.
+2026-12-03T20:27:22+0200 INFO --- logging initialized ---
+2026-12-03T20:27:22+0200 DDEBUG timer: config: 12 ms
+2026-12-03T20:27:23+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-12-03T20:27:23+0200 INFO Updating Subscription Management repositories.
+2026-12-03T20:27:23+0200 INFO Unable to read consumer identity
+2026-12-03T20:27:23+0200 INFO 
+This system is not registered with an entitlement server. You can use subscription-manager to register.
+
+2026-12-03T20:27:23+0200 DEBUG DNF version: 4.10.0
+2026-12-03T20:27:23+0200 DDEBUG Command: dnf install vim 
+2026-12-03T20:27:23+0200 DDEBUG Installroot: /
+2026-12-03T20:27:23+0200 DDEBUG Releasever: 9
+2026-12-03T20:27:23+0200 DEBUG cachedir: /var/cache/dnf
+2026-12-03T20:27:23+0200 DDEBUG Base command: install
+2026-12-03T20:27:23+0200 DDEBUG Extra commands: ['install', 'vim']
+2026-12-03T20:27:23+0200 DDEBUG Cleaning up.
+2026-12-03T20:27:23+0200 SUBDEBUG 
+Traceback (most recent call last):
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 67, in main
+    return _main(base, args, cli_class, option_parser_class)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 102, in _main
+    cli.configure(list(map(ucd, args)), option_parser())
+  File "/usr/lib/python3.9/site-packages/dnf/cli/cli.py", line 881, in configure
+    self.command.configure()
+  File "/usr/lib/python3.9/site-packages/dnf/cli/commands/install.py", line 67, in configure
+    commands._checkEnabledRepo(self.base)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/commands/__init__.py", line 92, in _checkEnabledRepo
+    raise dnf.cli.CliError(msg)
+dnf.cli.CliError: There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-03T20:27:23+0200 CRITICAL Error: There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-05T19:52:26+0200 INFO --- logging initialized ---
+2026-12-05T19:52:26+0200 DDEBUG timer: config: 17 ms
+2026-12-05T19:52:26+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-12-05T19:52:26+0200 INFO Updating Subscription Management repositories.
+2026-12-05T19:52:26+0200 INFO Unable to read consumer identity
+2026-12-05T19:52:27+0200 INFO 
+This system is not registered with an entitlement server. You can use subscription-manager to register.
+
+2026-12-05T19:52:27+0200 DEBUG DNF version: 4.10.0
+2026-12-05T19:52:27+0200 DDEBUG Command: dnf makecache --timer 
+2026-12-05T19:52:27+0200 DDEBUG Installroot: /
+2026-12-05T19:52:27+0200 DDEBUG Releasever: 9
+2026-12-05T19:52:27+0200 DEBUG cachedir: /var/cache/dnf
+2026-12-05T19:52:27+0200 DDEBUG Base command: makecache
+2026-12-05T19:52:27+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-12-05T19:52:27+0200 DEBUG Making cache files for all metadata files.
+2026-12-05T19:52:27+0200 INFO There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-05T19:52:27+0200 DDEBUG Cleaning up.
+2026-12-05T20:01:57+0200 INFO --- logging initialized ---
+2026-12-05T20:01:57+0200 DDEBUG timer: config: 5 ms
+2026-12-05T20:01:58+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-12-05T20:01:58+0200 INFO Updating Subscription Management repositories.
+2026-12-05T20:01:58+0200 INFO Unable to read consumer identity
+2026-12-05T20:01:58+0200 INFO 
+This system is not registered with an entitlement server. You can use subscription-manager to register.
+
+2026-12-05T20:01:58+0200 DEBUG DNF version: 4.10.0
+2026-12-05T20:01:58+0200 DDEBUG Command: dnf install vsftpd httpd samba 
+2026-12-05T20:01:58+0200 DDEBUG Installroot: /
+2026-12-05T20:01:58+0200 DDEBUG Releasever: 9
+2026-12-05T20:01:58+0200 DEBUG cachedir: /var/cache/dnf
+2026-12-05T20:01:58+0200 DDEBUG Base command: install
+2026-12-05T20:01:58+0200 DDEBUG Extra commands: ['install', 'vsftpd', 'httpd', 'samba']
+2026-12-05T20:01:58+0200 DDEBUG Cleaning up.
+2026-12-05T20:01:58+0200 SUBDEBUG 
+Traceback (most recent call last):
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 67, in main
+    return _main(base, args, cli_class, option_parser_class)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 102, in _main
+    cli.configure(list(map(ucd, args)), option_parser())
+  File "/usr/lib/python3.9/site-packages/dnf/cli/cli.py", line 881, in configure
+    self.command.configure()
+  File "/usr/lib/python3.9/site-packages/dnf/cli/commands/install.py", line 67, in configure
+    commands._checkEnabledRepo(self.base)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/commands/__init__.py", line 92, in _checkEnabledRepo
+    raise dnf.cli.CliError(msg)
+dnf.cli.CliError: There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-05T20:01:58+0200 CRITICAL Error: There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-07T19:17:50+0200 INFO --- logging initialized ---
+2026-12-07T19:17:50+0200 DDEBUG timer: config: 61 ms
+2026-12-07T19:17:50+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-12-07T19:17:50+0200 INFO Updating Subscription Management repositories.
+2026-12-07T19:17:50+0200 INFO Unable to read consumer identity
+2026-12-07T19:17:50+0200 INFO 
+This system is not registered with an entitlement server. You can use subscription-manager to register.
+
+2026-12-07T19:17:50+0200 DEBUG DNF version: 4.10.0
+2026-12-07T19:17:50+0200 DDEBUG Command: dnf makecache --timer 
+2026-12-07T19:17:50+0200 DDEBUG Installroot: /
+2026-12-07T19:17:50+0200 DDEBUG Releasever: 9
+2026-12-07T19:17:50+0200 DEBUG cachedir: /var/cache/dnf
+2026-12-07T19:17:50+0200 DDEBUG Base command: makecache
+2026-12-07T19:17:50+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-12-07T19:17:50+0200 DEBUG Making cache files for all metadata files.
+2026-12-07T19:17:50+0200 INFO There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-07T19:17:50+0200 DDEBUG Cleaning up.
+2026-12-07T20:15:45+0200 INFO --- logging initialized ---
+2026-12-07T20:15:45+0200 DDEBUG timer: config: 9 ms
+2026-12-07T20:15:45+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-12-07T20:15:45+0200 INFO Updating Subscription Management repositories.
+2026-12-07T20:15:45+0200 INFO Unable to read consumer identity
+2026-12-07T20:15:45+0200 INFO 
+This system is not registered with an entitlement server. You can use subscription-manager to register.
+
+2026-12-07T20:15:45+0200 DEBUG DNF version: 4.10.0
+2026-12-07T20:15:45+0200 DDEBUG Command: dnf install vim -y 
+2026-12-07T20:15:45+0200 DDEBUG Installroot: /
+2026-12-07T20:15:45+0200 DDEBUG Releasever: 9
+2026-12-07T20:15:45+0200 DEBUG cachedir: /var/cache/dnf
+2026-12-07T20:15:45+0200 DDEBUG Base command: install
+2026-12-07T20:15:45+0200 DDEBUG Extra commands: ['install', 'vim', '-y']
+2026-12-07T20:15:45+0200 DDEBUG Cleaning up.
+2026-12-07T20:15:45+0200 SUBDEBUG 
+Traceback (most recent call last):
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 67, in main
+    return _main(base, args, cli_class, option_parser_class)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 102, in _main
+    cli.configure(list(map(ucd, args)), option_parser())
+  File "/usr/lib/python3.9/site-packages/dnf/cli/cli.py", line 881, in configure
+    self.command.configure()
+  File "/usr/lib/python3.9/site-packages/dnf/cli/commands/install.py", line 67, in configure
+    commands._checkEnabledRepo(self.base)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/commands/__init__.py", line 92, in _checkEnabledRepo
+    raise dnf.cli.CliError(msg)
+dnf.cli.CliError: There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-07T20:15:45+0200 CRITICAL Error: There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-07T20:33:50+0200 INFO --- logging initialized ---
+2026-12-07T20:33:50+0200 DDEBUG timer: config: 5 ms
+2026-12-07T20:33:50+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-12-07T20:33:50+0200 INFO Updating Subscription Management repositories.
+2026-12-07T20:33:50+0200 INFO Unable to read consumer identity
+2026-12-07T20:33:50+0200 INFO 
+This system is not registered with an entitlement server. You can use subscription-manager to register.
+
+2026-12-07T20:33:50+0200 DEBUG DNF version: 4.10.0
+2026-12-07T20:33:50+0200 DDEBUG Command: dnf makecache --timer 
+2026-12-07T20:33:50+0200 DDEBUG Installroot: /
+2026-12-07T20:33:50+0200 DDEBUG Releasever: 9
+2026-12-07T20:33:50+0200 DEBUG cachedir: /var/cache/dnf
+2026-12-07T20:33:50+0200 DDEBUG Base command: makecache
+2026-12-07T20:33:50+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-12-07T20:33:50+0200 DEBUG Making cache files for all metadata files.
+2026-12-07T20:33:50+0200 INFO There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-07T20:33:50+0200 DDEBUG Cleaning up.
+2026-12-07T21:38:50+0200 INFO --- logging initialized ---
+2026-12-07T21:38:50+0200 DDEBUG timer: config: 16 ms
+2026-12-07T21:38:50+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-12-07T21:38:50+0200 INFO Updating Subscription Management repositories.
+2026-12-07T21:38:51+0200 DEBUG DNF version: 4.10.0
+2026-12-07T21:38:51+0200 DDEBUG Command: dnf makecache --timer 
+2026-12-07T21:38:51+0200 DDEBUG Installroot: /
+2026-12-07T21:38:51+0200 DDEBUG Releasever: 9
+2026-12-07T21:38:51+0200 DEBUG cachedir: /var/cache/dnf
+2026-12-07T21:38:51+0200 DDEBUG Base command: makecache
+2026-12-07T21:38:51+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-12-07T21:38:51+0200 DEBUG Making cache files for all metadata files.
+2026-12-07T21:38:51+0200 INFO There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-07T21:38:51+0200 DDEBUG Cleaning up.
+2026-12-09T19:42:42+0200 INFO --- logging initialized ---
+2026-12-09T19:42:42+0200 DDEBUG timer: config: 8 ms
+2026-12-09T19:42:43+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-12-09T19:42:43+0200 INFO Updating Subscription Management repositories.
+2026-12-09T19:42:44+0200 DEBUG DNF version: 4.10.0
+2026-12-09T19:42:44+0200 DDEBUG Command: dnf makecache --timer 
+2026-12-09T19:42:44+0200 DDEBUG Installroot: /
+2026-12-09T19:42:44+0200 DDEBUG Releasever: 9
+2026-12-09T19:42:44+0200 DEBUG cachedir: /var/cache/dnf
+2026-12-09T19:42:44+0200 DDEBUG Base command: makecache
+2026-12-09T19:42:44+0200 DDEBUG Extra commands: ['makecache', '--timer']
+2026-12-09T19:42:44+0200 DEBUG Making cache files for all metadata files.
+2026-12-09T19:42:44+0200 INFO There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-09T19:42:44+0200 DDEBUG Cleaning up.
+2026-12-09T20:09:37+0200 INFO --- logging initialized ---
+2026-12-09T20:09:37+0200 DDEBUG timer: config: 9 ms
+2026-12-09T20:09:38+0200 DEBUG Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, kpatch, needs-restarting, playground, product-id, repoclosure, repodiff, repograph, repomanage, reposync, subscription-manager, uploadprofile
+2026-12-09T20:09:38+0200 INFO Updating Subscription Management repositories.
+2026-12-09T20:09:39+0200 DEBUG DNF version: 4.10.0
+2026-12-09T20:09:39+0200 DDEBUG Command: dnf install tmux 
+2026-12-09T20:09:39+0200 DDEBUG Installroot: /
+2026-12-09T20:09:39+0200 DDEBUG Releasever: 9
+2026-12-09T20:09:39+0200 DEBUG cachedir: /var/cache/dnf
+2026-12-09T20:09:39+0200 DDEBUG Base command: install
+2026-12-09T20:09:39+0200 DDEBUG Extra commands: ['install', 'tmux']
+2026-12-09T20:09:39+0200 DDEBUG Cleaning up.
+2026-12-09T20:09:39+0200 SUBDEBUG 
+Traceback (most recent call last):
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 67, in main
+    return _main(base, args, cli_class, option_parser_class)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/main.py", line 102, in _main
+    cli.configure(list(map(ucd, args)), option_parser())
+  File "/usr/lib/python3.9/site-packages/dnf/cli/cli.py", line 881, in configure
+    self.command.configure()
+  File "/usr/lib/python3.9/site-packages/dnf/cli/commands/install.py", line 67, in configure
+    commands._checkEnabledRepo(self.base)
+  File "/usr/lib/python3.9/site-packages/dnf/cli/commands/__init__.py", line 92, in _checkEnabledRepo
+    raise dnf.cli.CliError(msg)
+dnf.cli.CliError: There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".
+2026-12-09T20:09:39+0200 CRITICAL Error: There are no enabled repositories in "/etc/yum.repos.d", "/etc/yum/repos.d", "/etc/distro.repos.d".

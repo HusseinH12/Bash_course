@@ -1,0 +1,38 @@
+2026-11-21 21:15:43,490 [INFO] rhsm-service:2559:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:15:43,494 [INFO] rhsm-service:2559:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:15:43,507 [INFO] rhsm-service:2559:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:15:43,508 [INFO] rhsm-service:2559:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:17:53,392 [ERROR] rhsm-service:2559:MainThread @cache.py:239 - [Errno 101] Network is unreachable
+2026-11-21 21:17:53,395 [WARNING] rhsm-service:2559:MainThread @cache.py:245 - Unable to reach server, using cached status.
+2026-11-21 21:17:53,397 [WARNING] rhsm-service:2559:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-11-21 21:17:53,398 [WARNING] rhsm-service:2559:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-11-21 21:17:54,039 [ERROR] rhsm-service:2559:MainThread @cache.py:239 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-11-21 21:17:54,041 [WARNING] rhsm-service:2559:MainThread @cache.py:245 - Unable to reach server, using cached status.
+2026-11-21 21:17:54,116 [INFO] rhsm-service:2559:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:17:54,117 [INFO] rhsm-service:2559:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:17:54,128 [INFO] rhsm-service:2559:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:17:54,130 [INFO] rhsm-service:2559:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:20:04,463 [ERROR] rhsm-service:2559:MainThread @cache.py:239 - [Errno 101] Network is unreachable
+2026-11-21 21:20:04,463 [WARNING] rhsm-service:2559:MainThread @cache.py:245 - Unable to reach server, using cached status.
+2026-11-21 21:20:04,465 [WARNING] rhsm-service:2559:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-11-21 21:20:04,466 [WARNING] rhsm-service:2559:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-11-21 21:20:05,220 [ERROR] rhsm-service:2559:MainThread @cache.py:239 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-11-21 21:20:05,221 [WARNING] rhsm-service:2559:MainThread @cache.py:245 - Unable to reach server, using cached status.
+2026-11-21 21:20:05,311 [INFO] rhsm-service:2559:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:20:05,313 [INFO] rhsm-service:2559:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:20:05,338 [INFO] rhsm-service:2559:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:20:05,340 [INFO] rhsm-service:2559:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:22:15,534 [ERROR] rhsm-service:2559:MainThread @cache.py:239 - [Errno 101] Network is unreachable
+2026-11-21 21:22:15,535 [WARNING] rhsm-service:2559:MainThread @cache.py:245 - Unable to reach server, using cached status.
+2026-11-21 21:22:15,536 [WARNING] rhsm-service:2559:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-11-21 21:22:15,538 [WARNING] rhsm-service:2559:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-11-21 21:25:31,055 [ERROR] rhsm-service:2559:MainThread @cache.py:239 - _ssl.c:1112: The handshake operation timed out
+2026-11-21 21:25:31,061 [WARNING] rhsm-service:2559:MainThread @cache.py:245 - Unable to reach server, using cached status.
+2026-11-21 21:25:31,209 [INFO] rhsm-service:2559:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:25:31,210 [INFO] rhsm-service:2559:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:25:31,215 [INFO] rhsm-service:2559:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:25:31,215 [INFO] rhsm-service:2559:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-21 21:25:31,798 [ERROR] rhsm-service:2559:MainThread @cache.py:239 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-11-21 21:25:31,798 [WARNING] rhsm-service:2559:MainThread @cache.py:245 - Unable to reach server, using cached status.
+2026-11-21 21:25:31,799 [WARNING] rhsm-service:2559:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-11-21 21:25:31,800 [WARNING] rhsm-service:2559:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.

@@ -1,0 +1,283 @@
+2026-12-03 19:19:31,678 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 19:19:31,685 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 19:19:31,710 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 19:19:31,711 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 19:19:32,451 [ERROR] rhsm-service:2530:MainThread @cache.py:239 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-12-03 19:19:32,452 [ERROR] rhsm-service:2530:MainThread @cache.py:242 - Server unreachable, registered, but no cache exists.
+2026-12-03 19:19:33,035 [ERROR] rhsm-service:2530:MainThread @cache.py:239 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-12-03 19:19:33,037 [WARNING] rhsm-service:2530:MainThread @cache.py:245 - Unable to reach server, using cached status.
+2026-12-03 19:19:33,045 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 19:19:33,047 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 19:19:33,054 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 19:19:33,055 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 19:19:33,588 [ERROR] rhsm-service:2530:MainThread @cache.py:239 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-12-03 19:19:33,590 [ERROR] rhsm-service:2530:MainThread @cache.py:242 - Server unreachable, registered, but no cache exists.
+2026-12-03 19:19:33,597 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 19:19:33,598 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,625 [CRITICAL] rhsmcertd-worker:4107:MainThread @rhsmcertd_worker.py:242 - Consumer profile "1b16857e-6153-48b1-90d9-72f6be6fb215" has been deleted from the server. Its local certificates will now be archived
+2026-12-03 20:07:00,658 [CRITICAL] rhsmcertd-worker:4107:MainThread @rhsmcertd_worker.py:244 - Certificates archived to '/etc/pki/consumer.old'. Contact your system administrator if you need more information.
+2026-12-03 20:07:00,658 [ERROR] rhsmcertd-worker:4107:MainThread @rhsmcertd_worker.py:274 - Error while updating certificates using daemon
+2026-12-03 20:07:00,659 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,663 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,672 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,673 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,658 [ERROR] rhsmcertd-worker:4107:MainThread @rhsmcertd_worker.py:276 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+Traceback (most recent call last):
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/scripts/rhsmcertd_worker.py", line 265, in main
+    _main(options, log)
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/scripts/rhsmcertd_worker.py", line 246, in _main
+    raise ge
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/scripts/rhsmcertd_worker.py", line 208, in _main
+    action_client.update(options.autoheal)
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/base_action_client.py", line 52, in update
+    self.update_reports = self._run_updates(autoheal)
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/base_action_client.py", line 86, in _run_updates
+    update_report = self._run_update(lib)
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/base_action_client.py", line 60, in _run_update
+    update_report = lib.update()
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/certlib.py", line 30, in update
+    self.report = self.locker.run(self._do_update)
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/certlib.py", line 16, in run
+    return action()
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/entcertlib.py", line 39, in _do_update
+    return action.perform()
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/entcertlib.py", line 116, in perform
+    expected = self._get_expected_serials()
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/entcertlib.py", line 291, in _get_expected_serials
+    exp = self.get_certificate_serials_list()
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/entcertlib.py", line 271, in get_certificate_serials_list
+    reply = self.uep.getCertificateSerials(identity.uuid)
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 1448, in getCertificateSerials
+    return self.conn.request_get(method)
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 929, in request_get
+    return self._request("GET", method, headers=headers, cert_key_pairs=cert_key_pairs)
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 961, in _request
+    result = super(Restlib, self)._request(request_type, method,
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 814, in _request
+    self.validateResponse(result, request_type, handler)
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 856, in validateResponse
+    raise GoneException(response['status'],
+rhsm.connection.GoneException: HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-12-03 20:07:00,701 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,702 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,855 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,856 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,869 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,870 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,906 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,908 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,913 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,915 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,924 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,925 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,945 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,946 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,952 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,952 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,956 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,958 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,979 [INFO] rhsm-service:2530:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-03 20:07:00,980 [INFO] rhsm-service:2530:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-05 19:36:43,908 [INFO] rhsm-service:2591:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-05 19:36:43,915 [INFO] rhsm-service:2591:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-05 19:36:43,940 [INFO] rhsm-service:2591:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-05 19:36:43,941 [INFO] rhsm-service:2591:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-05 19:36:44,068 [INFO] rhsm-service:2591:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-05 19:36:44,069 [INFO] rhsm-service:2591:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-05 19:36:44,078 [INFO] rhsm-service:2591:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-05 19:36:44,079 [INFO] rhsm-service:2591:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-05 19:45:12,311 [ERROR] rhsmcertd-worker:2981:MainThread @rhsmcertd_worker.py:194 - Either the consumer is not registered or the certificates are corrupted. Certificate update using daemon failed.
+2026-12-07 18:30:07,759 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 18:30:07,763 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 18:30:07,770 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 18:30:07,770 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 18:30:07,792 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 18:30:07,792 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 18:30:07,795 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 18:30:07,796 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 18:47:29,878 [ERROR] rhsmcertd-worker:2975:MainThread @rhsmcertd_worker.py:194 - Either the consumer is not registered or the certificates are corrupted. Certificate update using daemon failed.
+2026-12-07 20:09:24,006 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:09:24,009 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:09:24,032 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:09:24,032 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:09:24,102 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:09:24,103 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:09:24,108 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:09:24,108 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:10:25,051 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:10:25,053 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:10:25,062 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:10:25,062 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:10:25,085 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:10:25,086 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:10:25,088 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:10:25,089 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:19:30,589 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:19:30,590 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:19:30,598 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:19:30,599 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:19:30,628 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:19:30,631 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:19:30,637 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:19:30,637 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:21:16,894 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:21:16,896 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:21:16,906 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:21:16,906 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:21:16,932 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:21:16,933 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:21:16,936 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 20:21:16,937 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:12,328 [INFO] subscription-manager:10436:MainThread @managerlib.py:69 - Consumer created: control.example.com (ca1ef366-d6ac-47e4-bd70-f11342fdb556)
+2026-12-07 21:04:12,953 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:12,955 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:12,970 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:12,971 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:12,977 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:12,977 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:13,613 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:13,614 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:13,620 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:13,620 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:14,213 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:14,214 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:14,216 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:14,216 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:14,219 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:14,219 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:14,775 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:14,775 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:14,817 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:14,818 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:14,910 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:14,911 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:14,926 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:14,927 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:15,553 [INFO] subscription-manager:10436:MainThread @entcertlib.py:129 - certs updated:
+Total updates: 1
+Found (local) serial# []
+Expected (UEP) serial# [7855756267713118856]
+Added (new)
+  [sn:7855756267713118856 ( Content Access,) @ /etc/pki/entitlement/7855756267713118856.pem]
+Deleted (rogue):
+  <NONE>
+2026-12-07 21:04:15,584 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:15,584 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:16,084 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:16,085 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:16,167 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:16,167 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:16,169 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:16,169 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:16,602 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:16,603 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:16,752 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:16,753 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:16,756 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:16,757 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:16,759 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:16,759 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:17,170 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:17,174 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:17,344 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:17,345 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:17,941 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:17,942 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:18,083 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:18,084 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:18,088 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:18,088 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:18,528 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:18,529 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:18,708 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:18,709 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:18,712 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:18,713 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:18,715 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:18,715 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:19,312 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:19,312 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:19,946 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:19,946 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:19,952 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:19,953 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:20,155 [WARNING] subscription-manager:10436:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:20,156 [WARNING] subscription-manager:10436:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:20,743 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:20,743 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:20,748 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:20,749 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:20,756 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:20,756 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:20,833 [WARNING] subscription-manager:10436:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:20,834 [WARNING] subscription-manager:10436:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:21,426 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:21,427 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:21,532 [WARNING] subscription-manager:10436:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:21,532 [WARNING] subscription-manager:10436:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:22,147 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:22,147 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:22,153 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:22,153 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:22,173 [WARNING] subscription-manager:10436:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:22,174 [WARNING] subscription-manager:10436:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:22,895 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:22,896 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:22,904 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:22,905 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:22,910 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:22,911 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:23,628 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:23,628 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:04:24,349 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:24,350 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:24,353 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:24,353 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:04:25,027 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:04:25,027 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:05:34,924 [WARNING] subscription-manager:10692:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:05:34,924 [WARNING] subscription-manager:10692:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:05:35,632 [WARNING] subscription-manager:10692:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:05:35,633 [WARNING] subscription-manager:10692:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:05:37,287 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:05:37,287 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:05:37,290 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:37,290 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:37,297 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:37,300 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:37,940 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:05:37,940 [WARNING] rhsm-service:2562:Thread-FileSystemWatcher @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:05:37,950 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:05:37,951 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:05:38,580 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:38,582 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:38,585 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:38,586 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:39,155 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:05:39,157 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:05:39,162 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:39,164 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:39,169 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:39,169 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:39,835 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:05:39,836 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-07 21:05:40,433 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:40,434 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:40,441 [INFO] rhsm-service:2562:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:40,441 [INFO] rhsm-service:2562:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-07 21:05:40,990 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-07 21:05:40,991 [WARNING] rhsm-service:2562:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-09 19:01:13,360 [INFO] rhsm-service:2568:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-09 19:01:13,363 [INFO] rhsm-service:2568:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-09 19:01:13,385 [INFO] rhsm-service:2568:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-09 19:01:13,385 [INFO] rhsm-service:2568:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-09 19:01:14,452 [WARNING] rhsm-service:2568:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-09 19:01:14,452 [WARNING] rhsm-service:2568:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-09 19:01:15,006 [INFO] rhsm-service:2568:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-09 19:01:15,008 [INFO] rhsm-service:2568:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-09 19:01:15,021 [INFO] rhsm-service:2568:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-09 19:01:15,022 [INFO] rhsm-service:2568:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-09 19:01:15,541 [WARNING] rhsm-service:2568:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-12-09 19:01:15,542 [WARNING] rhsm-service:2568:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-12-09 19:01:15,556 [INFO] rhsm-service:2568:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-12-09 19:01:15,557 [INFO] rhsm-service:2568:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'

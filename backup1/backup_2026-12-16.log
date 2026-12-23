@@ -1,0 +1,41 @@
+sending incremental file list
+created directory ./backup/current
+./
+file1.txt
+file2.txt
+file3.txt
+file4.txt
+file5.txt
+
+sent 167 bytes  received 73 bytes  480.00 bytes/sec
+total size is 0  speedup is 0.00 (DRY RUN)
+sending incremental file list
+created directory ./backup/current
+./
+file1.txt
+file2.txt
+file3.txt
+file4.txt
+file5.txt
+
+sent 351 bytes  received 153 bytes  1,008.00 bytes/sec
+total size is 0  speedup is 0.00
+sending incremental file list
+
+sent 149 bytes  received 12 bytes  322.00 bytes/sec
+total size is 0  speedup is 0.00
+sending incremental file list
+file1.txt
+
+sent 200 bytes  received 35 bytes  470.00 bytes/sec
+total size is 0  speedup is 0.00
+sending incremental file list
+deleting backup/2026-12-16/file1.txt
+cannot delete non-empty directory: backup/2026-12-16
+cannot delete non-empty directory: backup
+deleting file2.txt
+./
+file9.txt
+
+sent 205 bytes  received 185 bytes  780.00 bytes/sec
+total size is 0  speedup is 0.00

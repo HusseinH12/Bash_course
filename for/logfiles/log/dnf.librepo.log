@@ -1,0 +1,385 @@
+2026-06-11T18:13:32+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-11T21:39:27+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-11T21:42:16+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-11T21:44:36+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-11T21:44:51+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-11T21:44:56+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-06-11T21:44:57+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/609cb7449cd2bbde686e97d83a2f06bd21ec33634fa0e137e2cbd0cf493378f5-primary.xml.gz
+2026-06-11T21:44:57+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/3f5c2554f1399a3cb4ba1b290be488631de32a12a309c6eeeccacd55323dde28-filelists.xml.gz
+2026-06-11T21:44:57+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/413dd07a7fbcda4576dc7dad215edfee65cb9532b7f0a8864b00d24f5c98e50c-comps.xml
+2026-06-11T21:44:58+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/722f2dfe-1165-4733-ae20-f0dd918d8a9d
+2026-06-11T21:44:58+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/eb85bcbc72be26421b499742eb916a3e62c22dc4d3db60717b7fc4ee60c60bfa-updateinfo.xml.gz
+2026-06-11T21:45:35+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-06-11T21:45:35+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/3eef7abb9f75cf081c7038f6ea48d3d9fc7f992960db2c02a32f90a00e78ffca-primary.xml.gz
+2026-06-11T21:45:35+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/7aec1fbb94b494c1b501fe117e8d1c805961263aa8329888700a73aee5eb66ca-filelists.xml.gz
+2026-06-11T21:45:35+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ab7f284bc10de8b71560bdaa51bb79d443c54085315e8efb48f55796dac6f354-comps.xml
+2026-06-11T21:45:36+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/f21ae6851248116da7bddccc15e042883723527a737f3ad1544cff2144a7adac-modules.yaml.gz
+2026-06-11T21:45:36+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a1c590a4-f867-46b0-980f-714a6a89e66e
+2026-06-11T21:45:36+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/e8add6907cd55955dce5ab6dc00228b8279f6e35c67e5e16a050787983d235a3-updateinfo.xml.gz
+2026-06-11T21:47:04+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-06-11T21:47:05+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/ada1d24d545d67befd42b206f754bbd8d22da81613f6deaf6e4eb9cb809f8063-primary.xml.gz
+2026-06-11T21:47:05+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/63f5a3c14268ce783dec2f2709705e228479ecff5a1a7ded0148d9745ffb9c11-filelists.xml.gz
+2026-06-11T21:47:05+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/a27718cc28ec6d71432e0ef3e6da544b7f9d93f6bb7d0a55aacd592d03144b70-comps.xml
+2026-06-11T21:47:05+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/913ca650-3ed9-4578-b646-1c553f05124e
+2026-06-11T21:47:06+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/d48396f2c3710eac422079b3a955310542780ac2feb89a934f70add0aa83ec73-updateinfo.xml.gz
+2026-06-11T22:17:55+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-11T22:18:04+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-11T22:18:16+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/l/libnsl2-2.0.0-1.el9.x86_64.rpm
+2026-06-11T22:18:16+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/m/mpdecimal-2.5.1-3.el9.x86_64.rpm
+2026-06-11T22:18:16+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/python3.12-pycparser-2.20-2.el9.noarch.rpm
+2026-06-11T22:18:17+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/python3.12-ply-3.11-2.el9.noarch.rpm
+2026-06-11T22:18:17+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/python3.12-pyyaml-6.0.1-2.el9.x86_64.rpm
+2026-06-11T22:18:17+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/python3.12-3.12.9-1.el9_6.2.x86_64.rpm
+2026-06-11T22:18:17+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/python3.12-libs-3.12.9-1.el9_6.2.x86_64.rpm
+2026-06-11T22:18:17+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/python3.12-setuptools-68.2.2-5.el9_6.noarch.rpm
+2026-06-11T22:18:18+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/python3.12-pip-wheel-23.2.1-5.el9.noarch.rpm
+2026-06-11T22:18:18+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/git-core-2.52.0-1.el9.x86_64.rpm
+2026-06-11T22:18:19+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/s/sshpass-1.09-5.el9ap.x86_64.rpm
+2026-06-11T22:18:19+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/a/ansible-builder-3.1.1-2.1.el9ap.noarch.rpm
+2026-06-11T22:18:19+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/b/bindep-2.13.0-2.el9ap.noarch.rpm
+2026-06-11T22:18:20+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-ansible-runner-2.4.2-3.el9ap.noarch.rpm
+2026-06-11T22:18:20+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-attrs-22.2.0-2.el9ap.noarch.rpm
+2026-06-11T22:18:20+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-bracex-2.4-2.el9ap.noarch.rpm
+2026-06-11T22:18:20+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-daemon-3.1.2-3.el9ap.noarch.rpm
+2026-06-11T22:18:21+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-distro-1.9.0-2.el9ap.noarch.rpm
+2026-06-11T22:18:21+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-filelock-3.13.1-2.el9ap.noarch.rpm
+2026-06-11T22:18:21+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-jinja2-3.1.6-2.el9ap.noarch.rpm
+2026-06-11T22:18:21+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-jsonschema-4.21.1-2.el9ap.noarch.rpm
+2026-06-11T22:18:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-jsonschema-specifications-2023.12.1-2.el9ap.noarch.rpm
+2026-06-11T22:18:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-lockfile-0.12.2-3.el9ap.noarch.rpm
+2026-06-11T22:18:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-markupsafe-2.1.5-2.el9ap.x86_64.rpm
+2026-06-11T22:18:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-mypy-extensions-1.0.0-2.el9ap.noarch.rpm
+2026-06-11T22:18:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-onigurumacffi-1.3.0-2.el9ap.x86_64.rpm
+2026-06-11T22:18:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-packaging-23.2-2.el9.noarch.rpm
+2026-06-11T22:18:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-parsley-1.3-4.el9ap.noarch.rpm
+2026-06-11T22:18:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-pbr-6.0.0-3.el9ap.noarch.rpm
+2026-06-11T22:18:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-pexpect-4.9.0-2.el9ap.noarch.rpm
+2026-06-11T22:18:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-platformdirs-4.2.0-2.el9ap.noarch.rpm
+2026-06-11T22:18:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-ptyprocess-0.7.0-2.el9ap.noarch.rpm
+2026-06-11T22:18:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-referencing-0.36.2-3.el9ap.noarch.rpm
+2026-06-11T22:18:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-resolvelib-1.0.1-2.el9ap.noarch.rpm
+2026-06-11T22:18:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-rpds-py-0.18.1-3.el9ap.x86_64.rpm
+2026-06-11T22:18:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-ruamel-yaml-0.18.15-2.el9ap.noarch.rpm
+2026-06-11T22:18:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-ruamel-yaml-clib-0.2.15-2.el9ap.x86_64.rpm
+2026-06-11T22:18:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-subprocess-tee-0.4.2-2.el9ap.noarch.rpm
+2026-06-11T22:18:24+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-typing-extensions-4.15.0-2.el9ap.noarch.rpm
+2026-06-11T22:18:24+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-wcmatch-8.5-2.el9ap.noarch.rpm
+2026-06-11T22:18:24+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/a/ansible-core-2.16.18-1.el9ap.noarch.rpm
+2026-06-11T22:18:24+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-black-26.3.1-1.el9ap.noarch.rpm
+2026-06-11T22:18:24+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-cffi-2.0.0-1.el9ap.x86_64.rpm
+2026-06-11T22:18:24+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-cryptography-46.0.5-2.el9ap.x86_64.rpm
+2026-06-11T22:18:24+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-pathspec-1.0.4-1.el9ap.noarch.rpm
+2026-06-11T22:18:25+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-pytokens-0.4.1-1.el9ap.x86_64.rpm
+2026-06-11T22:18:25+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/y/yamllint-1.38.0-1.el9ap.noarch.rpm
+2026-06-11T22:18:25+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/a/ansible-lint-26.4.0-1.el9ap.noarch.rpm
+2026-06-11T22:18:25+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/a/ansible-navigator-26.4.0-2.el9ap.noarch.rpm
+2026-06-11T22:18:25+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-ansible-compat-26.3.0-2.el9ap.noarch.rpm
+2026-06-11T22:18:26+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/Packages/p/python3.12-click-8.3.3-1.el9ap.noarch.rpm
+2026-06-11T22:18:27+0200 INFO Downloading: file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+2026-06-13T14:57:28+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-13T15:11:26+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-13T15:11:32+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-06-13T15:11:34+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-06-13T15:11:37+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-06-13T16:28:27+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-13T17:54:26+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-13T19:23:26+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-13T19:23:32+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-06-13T19:23:34+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-06-13T19:23:39+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-06-13T20:39:26+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-13T21:03:22+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-13T21:04:24+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-20T16:46:33+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-20T16:46:39+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-06-20T16:46:39+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-06-20T16:46:40+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/cf7f87ff3a7b00ccf28f2e0c9e9e1322ef90df33edac800ee9426a7e717d7a3e-primary.xml.gz
+2026-06-20T16:46:40+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/36a034d6617fec4d341b6b8207f4ee32406ecd4f4d1f995b4a5ac5c2436b038b-filelists.xml.gz
+2026-06-20T16:46:40+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/413dd07a7fbcda4576dc7dad215edfee65cb9532b7f0a8864b00d24f5c98e50c-comps.xml
+2026-06-20T16:46:41+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/722f2dfe-1165-4733-ae20-f0dd918d8a9d
+2026-06-20T16:46:41+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/cb3e938e42df4917ac3b327570e804f5257eb36a7e9797235bff97ba2d688080-updateinfo.xml.gz
+2026-06-20T16:48:15+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-06-20T16:48:15+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-06-20T16:48:16+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ad45c20fe822f08398434aae6805428b7a5c25a2c56db58d2b892b1e171b4804-primary.xml.gz
+2026-06-20T16:48:16+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/493f901998dab4961c402b1d046e52aad16570904017d511e93825718658f8e9-filelists.xml.gz
+2026-06-20T16:48:16+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ab7f284bc10de8b71560bdaa51bb79d443c54085315e8efb48f55796dac6f354-comps.xml
+2026-06-20T16:48:17+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/9b82874452d874190901dca70a7d224ce7a1099df0a203d985b79788a8e0c95a-modules.yaml.gz
+2026-06-20T16:48:18+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a1c590a4-f867-46b0-980f-714a6a89e66e
+2026-06-20T16:48:18+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/054be48963b2d4350f1ef6459be1b2a2c1f1a7772c1fd1a44645289dc9c6818c-updateinfo.xml.gz
+2026-06-20T16:49:53+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-06-20T18:23:33+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-20T19:24:17+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-20T19:24:42+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-20T19:59:23+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-20T19:59:30+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-06-20T19:59:31+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-06-20T19:59:33+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-06-20T21:03:33+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-20T21:27:47+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-06-20T21:28:01+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/v/vim-common-8.2.2637-26.el9_8.5.x86_64.rpm
+2026-06-20T21:28:01+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/v/vim-enhanced-8.2.2637-26.el9_8.5.x86_64.rpm
+2026-08-12T18:31:24+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-12T18:31:50+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-08-12T18:31:51+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-08-12T18:31:51+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/a4aea2e429595a167da77b93823450bd5f4764dfda8162d9c7e89cbe2671873c-primary.xml.gz
+2026-08-12T18:31:51+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/381317ab9663c15839f3c21267b810a70e98d9cd788b3e709775a94ecf365398-filelists.xml.gz
+2026-08-12T18:31:51+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/413dd07a7fbcda4576dc7dad215edfee65cb9532b7f0a8864b00d24f5c98e50c-comps.xml
+2026-08-12T18:31:52+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/722f2dfe-1165-4733-ae20-f0dd918d8a9d
+2026-08-12T18:31:53+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/5ec5878ffa7af8b4f48a9b5040a7065aefc84937a693299f77a2bbdb2df54154-updateinfo.xml.gz
+2026-08-12T18:32:41+0200 INFO Serious error - Curl code (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/a4aea2e429595a167da77b93823450bd5f4764dfda8162d9c7e89cbe2671873c-primary.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds]
+2026-08-12T18:32:41+0200 INFO Error during transfer: Curl error (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/a4aea2e429595a167da77b93823450bd5f4764dfda8162d9c7e89cbe2671873c-primary.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds]
+2026-08-12T18:32:41+0200 INFO Serious error - Curl code (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/381317ab9663c15839f3c21267b810a70e98d9cd788b3e709775a94ecf365398-filelists.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds]
+2026-08-12T18:32:41+0200 INFO Error during transfer: Curl error (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/381317ab9663c15839f3c21267b810a70e98d9cd788b3e709775a94ecf365398-filelists.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds]
+2026-08-12T18:32:41+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/a4aea2e429595a167da77b93823450bd5f4764dfda8162d9c7e89cbe2671873c-primary.xml.gz
+2026-08-12T18:33:29+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/381317ab9663c15839f3c21267b810a70e98d9cd788b3e709775a94ecf365398-filelists.xml.gz
+2026-08-12T18:34:25+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-12T18:34:26+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-12T18:34:27+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/fb81ab4e8f195e559ea26781945b0e33c4ef01e7a57696206069f644b8f5bd16-primary.xml.gz
+2026-08-12T18:34:27+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/5034608e786ff24a605398b2e825b8ad46039ac80c10f9de018e6ca393741db9-filelists.xml.gz
+2026-08-12T18:34:27+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ab7f284bc10de8b71560bdaa51bb79d443c54085315e8efb48f55796dac6f354-comps.xml
+2026-08-12T18:34:28+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/367ab2294d5ff6e58e83444afdab4ee017325fb9978d263594e3f7830415340b-modules.yaml.gz
+2026-08-12T18:34:28+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a1c590a4-f867-46b0-980f-714a6a89e66e
+2026-08-12T18:34:28+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/46b060680a55932cc62ccc394501f9bd108d3ad04435617205e9baf5420e9cc0-updateinfo.xml.gz
+2026-08-12T18:35:16+0200 INFO Serious error - Curl code (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/5034608e786ff24a605398b2e825b8ad46039ac80c10f9de018e6ca393741db9-filelists.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds]
+2026-08-12T18:35:16+0200 INFO Error during transfer: Curl error (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/5034608e786ff24a605398b2e825b8ad46039ac80c10f9de018e6ca393741db9-filelists.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds]
+2026-08-12T18:35:16+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/5034608e786ff24a605398b2e825b8ad46039ac80c10f9de018e6ca393741db9-filelists.xml.gz
+2026-08-12T18:37:04+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-08-12T18:37:05+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-08-12T18:37:06+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/dd5fb9863fd5a1cb3d94ae4bcc0591978ef7a2e6cd37891c194d58ce574ffaa0-primary.xml.gz
+2026-08-12T18:37:06+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/f1e5dc78f99fd01d8f4361bf01dca4d0e0a522b4dcddd0ed18a40e5923bea4a1-filelists.xml.gz
+2026-08-12T18:37:06+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/a27718cc28ec6d71432e0ef3e6da544b7f9d93f6bb7d0a55aacd592d03144b70-comps.xml
+2026-08-12T18:37:06+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/913ca650-3ed9-4578-b646-1c553f05124e
+2026-08-12T18:37:07+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/0e888bc06ff2b21b1319541153c7f2b9262e75df63591c552146a49972143a95-updateinfo.xml.gz
+2026-08-12T20:24:24+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-17T17:12:28+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-17T17:12:37+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-08-17T17:12:38+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-08-17T17:12:38+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/f37f6bff29014e698b54f81318560cb93914aca9103df2825293ff34c50c96fd-primary.xml.gz
+2026-08-17T17:12:38+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/da75651e9090aa7309415c4210b3f2728dfeb06198bf46e36b68868673ada9de-filelists.xml.gz
+2026-08-17T17:12:38+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/413dd07a7fbcda4576dc7dad215edfee65cb9532b7f0a8864b00d24f5c98e50c-comps.xml
+2026-08-17T17:12:39+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/722f2dfe-1165-4733-ae20-f0dd918d8a9d
+2026-08-17T17:12:40+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/b2801401b3106b95546f23b8afa03fdb9ff0139451d8637f8ec4d814822cdf85-updateinfo.xml.gz
+2026-08-17T17:14:02+0200 INFO Serious error - Curl code (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/f37f6bff29014e698b54f81318560cb93914aca9103df2825293ff34c50c96fd-primary.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds]
+2026-08-17T17:14:02+0200 INFO Error during transfer: Curl error (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/f37f6bff29014e698b54f81318560cb93914aca9103df2825293ff34c50c96fd-primary.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds]
+2026-08-17T17:14:02+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/f37f6bff29014e698b54f81318560cb93914aca9103df2825293ff34c50c96fd-primary.xml.gz
+2026-08-17T17:16:28+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-17T17:16:38+0200 INFO Error during transfer: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-08-17T17:16:38+0200 INFO Error while downloading: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-08-17T18:20:28+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-17T18:36:02+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-17T18:36:09+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-17T18:36:29+0200 INFO Error during transfer: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-08-17T18:36:29+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-17T18:36:45+0200 INFO Error during transfer: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-08-17T18:36:45+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-17T18:36:45+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-17T18:36:46+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/2dd74c049affd1ba7bf8babf0854a9e72da7af3b914d2b7914720c98805e7358-primary.xml.gz
+2026-08-17T18:36:46+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/deeb450a21fd77cb9f7310196f3ebb8fe93ed26791452542a7a1fc208dd1e6c5-filelists.xml.gz
+2026-08-17T18:36:46+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ab7f284bc10de8b71560bdaa51bb79d443c54085315e8efb48f55796dac6f354-comps.xml
+2026-08-17T18:36:47+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/15d97a2b033ce739e4fe4dd6790ebc7a64f62fe1f03f25b13e6701f0cf736e26-modules.yaml.gz
+2026-08-17T18:36:47+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a1c590a4-f867-46b0-980f-714a6a89e66e
+2026-08-17T18:36:48+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/5de26d8534e4850f919db656b3c30fcdef203f2050a8b9fdcfce274f18d03ed0-updateinfo.xml.gz
+2026-08-17T18:37:51+0200 INFO Serious error - Curl code (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/deeb450a21fd77cb9f7310196f3ebb8fe93ed26791452542a7a1fc208dd1e6c5-filelists.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds]
+2026-08-17T18:37:51+0200 INFO Error during transfer: Curl error (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/deeb450a21fd77cb9f7310196f3ebb8fe93ed26791452542a7a1fc208dd1e6c5-filelists.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds]
+2026-08-17T18:37:51+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/deeb450a21fd77cb9f7310196f3ebb8fe93ed26791452542a7a1fc208dd1e6c5-filelists.xml.gz
+2026-08-17T18:39:33+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-08-17T18:39:43+0200 INFO Error during transfer: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-08-17T18:39:43+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-08-17T19:22:28+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-19T18:18:14+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-19T18:20:17+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-08-19T18:20:18+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/e60923025725579709ad94b83ede9cb0359d2fe2451cd66c694beeee28c1192b-primary.xml.gz
+2026-08-19T18:20:18+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/12ac3538207a0c19e616b5567f214d7b61d4ffbe6f3d725e5f077463e4a8eb86-filelists.xml.gz
+2026-08-19T18:20:18+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/413dd07a7fbcda4576dc7dad215edfee65cb9532b7f0a8864b00d24f5c98e50c-comps.xml
+2026-08-19T18:20:20+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/722f2dfe-1165-4733-ae20-f0dd918d8a9d
+2026-08-19T18:20:20+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/6608d5af180541aeffb7d178d6269508efff8895b579f3160d686683f60f436e-updateinfo.xml.gz
+2026-08-19T18:21:14+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-19T18:21:14+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a0e0539e9d1a984f9151b38f536f6d127dc518c6d6e48b85624b4f9d784ad4a7-primary.xml.gz
+2026-08-19T18:21:14+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/d01cb97180b815a8a8307e356cc5275b584a9d177321cde317122536dfcd2bf0-filelists.xml.gz
+2026-08-19T18:21:14+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ab7f284bc10de8b71560bdaa51bb79d443c54085315e8efb48f55796dac6f354-comps.xml
+2026-08-19T18:21:16+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/34cb8c8e2ccd859e87c2614aa1ee6d4721097668973207627086601a64ba360f-modules.yaml.gz
+2026-08-19T18:21:17+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a1c590a4-f867-46b0-980f-714a6a89e66e
+2026-08-19T18:21:17+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/bf2117aa100f13eb36970e6b63a74025a8e6c2ef3ea84d873aa9ea4a2fadced5-updateinfo.xml.gz
+2026-08-19T18:21:54+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-08-19T18:21:54+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/d86b82d59935e8ac5c5f6a0ef654aa41979ce9f4a10244c31c85d2a3f84fbb67-primary.xml.gz
+2026-08-19T18:21:54+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/dab65ea9bdd5c2b8893eb8afc6506e092828be8a73bebbf2731f9e8f2b70c81b-filelists.xml.gz
+2026-08-19T18:21:54+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/a27718cc28ec6d71432e0ef3e6da544b7f9d93f6bb7d0a55aacd592d03144b70-comps.xml
+2026-08-19T18:21:55+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/913ca650-3ed9-4578-b646-1c553f05124e
+2026-08-19T18:21:55+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/8cc3c0252524d396ce5269a745d0b3aa200d6eaf9acf01de7b3c3c775c9fbd3a-updateinfo.xml.gz
+2026-08-19T20:01:15+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-24T18:43:05+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-24T18:43:12+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-08-24T18:43:12+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-08-24T18:43:13+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/14378994d6a465d98594e11cb9193c3e7905091b5033a080b48b9ac66698f41e-primary.xml.gz
+2026-08-24T18:43:13+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/d2310d516e78da0694160de657bc1e466dab6a3eb0ffd65e122219464950d2fb-filelists.xml.gz
+2026-08-24T18:43:13+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/413dd07a7fbcda4576dc7dad215edfee65cb9532b7f0a8864b00d24f5c98e50c-comps.xml
+2026-08-24T18:43:14+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/722f2dfe-1165-4733-ae20-f0dd918d8a9d
+2026-08-24T18:43:14+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/38e34e0c89d5c076ee8bddcb4fa7b5bf8747e67c330574dfcba9d7b9daa71435-updateinfo.xml.gz
+2026-08-24T18:44:51+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-24T18:44:52+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-24T18:44:52+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/40dc6a6f2fac5571ea3ddee789da2d262293ee2bcc9431020276f38d65e28ee3-primary.xml.gz
+2026-08-24T18:44:52+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/90c13414c73b795f666b9827ffb0f79b158212f58c86476ca2a88ca9d0c2acb8-filelists.xml.gz
+2026-08-24T18:44:52+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ab7f284bc10de8b71560bdaa51bb79d443c54085315e8efb48f55796dac6f354-comps.xml
+2026-08-24T18:44:54+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/08891dad1835562a9058a914fd9f0df98cc457c06237af9b9652d8c6a31bfe7d-modules.yaml.gz
+2026-08-24T18:44:54+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a1c590a4-f867-46b0-980f-714a6a89e66e
+2026-08-24T18:44:55+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/823b7da0c4bef83e15bc1b2422f52b6421ba0b22c457c497ada34aefb2ad83b5-updateinfo.xml.gz
+2026-08-24T18:46:41+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-08-24T18:46:42+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-08-24T18:46:43+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/2e830652e777e3237fb3dffb2e1ec8bc9002ac69d011f5f029f1db58be5c6750-primary.xml.gz
+2026-08-24T18:46:43+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/f8570478936c7529800559f13a18ebbf9e7d7f9fa72e03453ee4f999b8c83dd8-filelists.xml.gz
+2026-08-24T18:46:43+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/a27718cc28ec6d71432e0ef3e6da544b7f9d93f6bb7d0a55aacd592d03144b70-comps.xml
+2026-08-24T18:46:43+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/913ca650-3ed9-4578-b646-1c553f05124e
+2026-08-24T18:46:44+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/62f5a8cd07974bc1349b381e0e16a2300eea9eb92908831a322e1fb461abae8d-updateinfo.xml.gz
+2026-08-24T20:04:05+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-26T18:50:29+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-26T18:50:36+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-08-26T18:50:36+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-08-26T18:50:37+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/759e4b9404f3590ec3ded22a3f131aac3299671573f67d31da46752e6837df52-primary.xml.gz
+2026-08-26T18:50:37+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/f837a425a9ca99021bf913ded7846fc7b0da065dfd5d0d661ec08bbcdbb3b927-filelists.xml.gz
+2026-08-26T18:50:37+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/413dd07a7fbcda4576dc7dad215edfee65cb9532b7f0a8864b00d24f5c98e50c-comps.xml
+2026-08-26T18:50:39+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/722f2dfe-1165-4733-ae20-f0dd918d8a9d
+2026-08-26T18:50:39+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/c198eb17f3afe2cc77f6574d344ffd5d68a75fab0722169470dbd9e84cac68d1-updateinfo.xml.gz
+2026-08-26T18:52:20+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-26T18:52:21+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-26T18:52:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ce47f39143d34f20f2d81b6cb51da1bacaa0c9f949c205565cac3eec8a44cfac-primary.xml.gz
+2026-08-26T18:52:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/54e7d4a07cc2163d9769c43c44f1d790fd77b25df6e562dc4e34122bf11f94b0-filelists.xml.gz
+2026-08-26T18:52:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ab7f284bc10de8b71560bdaa51bb79d443c54085315e8efb48f55796dac6f354-comps.xml
+2026-08-26T18:52:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/5318852ad7d83cc0af24d7be94083c7668329ad1405e50de53c854035760a048-modules.yaml.gz
+2026-08-26T18:52:24+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a1c590a4-f867-46b0-980f-714a6a89e66e
+2026-08-26T18:52:24+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/0e063baa99945b3316c6b62e6bdcef4df648e954cce6704a12e3a990097faca8-updateinfo.xml.gz
+2026-08-26T18:54:07+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-08-26T18:54:08+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-08-26T18:54:08+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/c73b351a35d0ca37e97e9be9ea6bb33b6c2361bfa0dd0b78e548f831f5abdbcf-primary.xml.gz
+2026-08-26T18:54:08+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/008eedd21b809bc2bab81ae1bb1d94357e9f5a7520c47990a8748ba711f5cb17-filelists.xml.gz
+2026-08-26T18:54:08+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/a27718cc28ec6d71432e0ef3e6da544b7f9d93f6bb7d0a55aacd592d03144b70-comps.xml
+2026-08-26T18:54:09+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/913ca650-3ed9-4578-b646-1c553f05124e
+2026-08-26T18:54:10+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/f68a99267b02c42c8c7ae3448d671df7eb85751c6413ee124f381df32422a250-updateinfo.xml.gz
+2026-08-26T20:13:39+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-26T21:35:08+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-31T17:45:51+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-31T17:46:00+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-08-31T17:46:00+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-08-31T17:46:01+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/36fbc2effb0164402c1e68757a4592fe7f12f7beaaf711accb5e59e6ce8f497f-primary.xml.gz
+2026-08-31T17:46:01+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/b078acce7d145c687b1398257edd6b5da6bfaeca3323811bc6b5df12aff5e585-filelists.xml.gz
+2026-08-31T17:46:01+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/413dd07a7fbcda4576dc7dad215edfee65cb9532b7f0a8864b00d24f5c98e50c-comps.xml
+2026-08-31T17:46:05+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/722f2dfe-1165-4733-ae20-f0dd918d8a9d
+2026-08-31T17:46:05+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/e1a59d6636b828686a9464029aeccc1ea7be19556eb4f5fcd7f4460c0dbf4034-updateinfo.xml.gz
+2026-08-31T17:47:49+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-31T17:47:50+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-08-31T17:47:51+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/c148cb2c21f2969f4a2ac462b72ec30dd9cce35cf5f6277de37f3a827a1d3c9c-primary.xml.gz
+2026-08-31T17:47:51+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/313dfbac2970976e71798162433dfca4f3d2dd29de7d65c1a8c78468c99f229a-filelists.xml.gz
+2026-08-31T17:47:51+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ab7f284bc10de8b71560bdaa51bb79d443c54085315e8efb48f55796dac6f354-comps.xml
+2026-08-31T17:47:52+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/66525b917924c2bd5cadd4a468a899df87484beef29680240afe728f6a07224f-modules.yaml.gz
+2026-08-31T17:47:53+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a1c590a4-f867-46b0-980f-714a6a89e66e
+2026-08-31T17:47:54+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/778d07e375f0741d0c562a906ba2fd021705b795b7ed4f1f3ea046eab783baa6-updateinfo.xml.gz
+2026-08-31T17:48:43+0200 INFO Serious error - Curl code (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/313dfbac2970976e71798162433dfca4f3d2dd29de7d65c1a8c78468c99f229a-filelists.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds]
+2026-08-31T17:48:43+0200 INFO Error during transfer: Curl error (28): Timeout was reached for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/313dfbac2970976e71798162433dfca4f3d2dd29de7d65c1a8c78468c99f229a-filelists.xml.gz [Operation too slow. Less than 1000 bytes/sec transferred the last 30 seconds]
+2026-08-31T17:48:43+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/313dfbac2970976e71798162433dfca4f3d2dd29de7d65c1a8c78468c99f229a-filelists.xml.gz
+2026-08-31T17:50:27+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-08-31T19:27:50+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-08-31T20:30:50+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-09-02T18:57:51+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-09-02T18:57:58+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-09-02T18:57:59+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-09-02T18:57:59+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/4d043cf745725082e6e4deb545c3dcb3d5c67c86e90a6cca802f8212d5c0b187-primary.xml.gz
+2026-09-02T18:57:59+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/73c10458eb55357045a9fb1282a1cb547013c5a1234461ff62f2d49410acfb78-filelists.xml.gz
+2026-09-02T18:57:59+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/413dd07a7fbcda4576dc7dad215edfee65cb9532b7f0a8864b00d24f5c98e50c-comps.xml
+2026-09-02T18:58:01+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/722f2dfe-1165-4733-ae20-f0dd918d8a9d
+2026-09-02T18:58:01+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/3f9e05317b651127e257c26fd5739b156dc32ba2aa25608630d5f5cd2566b5cc-updateinfo.xml.gz
+2026-09-02T18:59:39+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-09-02T18:59:40+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-09-02T18:59:41+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/118bf27d1c06b272e84b875220200e9e3de662a4f6b14454c29ec59f7b8fc1cd-primary.xml.gz
+2026-09-02T18:59:41+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a74566693722a407a78f4b4bccefad47f90b3c9f96efd2d569e259d836be9c04-filelists.xml.gz
+2026-09-02T18:59:41+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ab7f284bc10de8b71560bdaa51bb79d443c54085315e8efb48f55796dac6f354-comps.xml
+2026-09-02T18:59:42+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/4922fd428e4deac3257e65043e322f514d7300a15d85cdbb9df469db892f88b1-modules.yaml.gz
+2026-09-02T18:59:43+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a1c590a4-f867-46b0-980f-714a6a89e66e
+2026-09-02T18:59:43+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ca0a3ed4ed376a8eb8b35cb17f5b70eea28c6ad0e5724f303c961ecc6e8d3b55-updateinfo.xml.gz
+2026-09-02T19:01:25+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-09-02T19:01:26+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-09-02T19:01:26+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/35c30fa00d6f75cdbbfa6c2e3fd1fad2dd4e7e795d6e5a607dd67d75ec553fc5-primary.xml.gz
+2026-09-02T19:01:26+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/f66c9c60f45801e6bd15ccc774dde4bd280122a7c42556121ba8a5bf7e04f218-filelists.xml.gz
+2026-09-02T19:01:26+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/a27718cc28ec6d71432e0ef3e6da544b7f9d93f6bb7d0a55aacd592d03144b70-comps.xml
+2026-09-02T19:01:27+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/913ca650-3ed9-4578-b646-1c553f05124e
+2026-09-02T19:01:27+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/17bd674e33a8dfdc76bc26a696dc3cf771b5d5b220b4b2c4168c5146a4430f05-updateinfo.xml.gz
+2026-09-02T20:24:36+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-09-02T22:43:25+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-09-02T22:43:31+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-09-02T22:43:34+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-09-02T22:43:37+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-09-03T00:17:14+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-09-11T16:38:01+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-09-11T16:38:09+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-09-11T16:38:10+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-09-11T16:38:11+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/37cfd105f25b8570d15aee3fadf8edbd9ac9cc11a8c4f017075bab37ad1da12a-primary.xml.gz
+2026-09-11T16:38:11+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/45b358834ea1fcc29f7a3a4dcb3e4cc79987b0cf5f5dd08540429fa89374db93-filelists.xml.gz
+2026-09-11T16:38:11+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/413dd07a7fbcda4576dc7dad215edfee65cb9532b7f0a8864b00d24f5c98e50c-comps.xml
+2026-09-11T16:38:13+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/722f2dfe-1165-4733-ae20-f0dd918d8a9d
+2026-09-11T16:38:13+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/48c47e1063e369665c13b914430d1f66b9c71572bfe3d4005bcd6cc400d46c84-updateinfo.xml.gz
+2026-09-11T16:41:15+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-09-11T16:41:16+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-09-11T16:41:17+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/75806527a862023b21770957bb1e7b400d6075dbe3e96a9594a98e5114b187ff-primary.xml.gz
+2026-09-11T16:41:17+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/3dfa221de799ee98a1f120192c512ac53e133f3fda42a3ba19d6222bc4bd8299-filelists.xml.gz
+2026-09-11T16:41:17+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ab7f284bc10de8b71560bdaa51bb79d443c54085315e8efb48f55796dac6f354-comps.xml
+2026-09-11T16:41:18+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/e95e500c807e82466f58d9c5c003da512340e61b83c81070a541c9e041768cf4-modules.yaml.gz
+2026-09-11T16:41:19+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a1c590a4-f867-46b0-980f-714a6a89e66e
+2026-09-11T16:41:19+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/918b87ecd9c83cc46d7132c653b96b0115e60fd26e0659c2b50e9a089b94e81c-updateinfo.xml.gz
+2026-09-11T16:43:45+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-09-11T16:43:46+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-09-11T16:43:47+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/9b8011c31fb0808a569d3a0f4b52766ac21a118c815abb06f3dcb8c499caa6da-primary.xml.gz
+2026-09-11T16:43:47+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/a98277f3af8c417f1ad21c148d2d6201a6fd96caf8513860b363510bc86d345b-filelists.xml.gz
+2026-09-11T16:43:47+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/a27718cc28ec6d71432e0ef3e6da544b7f9d93f6bb7d0a55aacd592d03144b70-comps.xml
+2026-09-11T16:43:49+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/913ca650-3ed9-4578-b646-1c553f05124e
+2026-09-11T16:43:49+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/36b02c315ea9dde97fd8885ff3655c0155eb80c16540ea214bd2003563a46929-updateinfo.xml.gz
+2026-09-11T18:20:10+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-09-14T17:30:11+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-09-14T17:30:13+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-09-14T17:30:14+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-09-14T17:30:15+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/ff4c6609ff015a431dd77988c5f87c8d85d26176b0105355f2fb6989a45cdabe-primary.xml.gz
+2026-09-14T17:30:15+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/99fb14bde13ca7f1608cbffbed1285762c23ff877ef63ab8e3c3529217bb6dac-filelists.xml.gz
+2026-09-14T17:30:15+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/413dd07a7fbcda4576dc7dad215edfee65cb9532b7f0a8864b00d24f5c98e50c-comps.xml
+2026-09-14T17:30:16+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/722f2dfe-1165-4733-ae20-f0dd918d8a9d
+2026-09-14T17:30:16+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/7985370c091de256338d58ce31c8e507fce7ebb738d2953b3a7fbcf32ac057f4-updateinfo.xml.gz
+2026-09-14T17:31:19+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-09-14T17:31:19+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/repomd.xml
+2026-09-14T17:31:20+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/75a4397803ac93bc0f6da3389fee6bb186b2b628c7e53195e95bf127f38b9285-primary.xml.gz
+2026-09-14T17:31:20+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/7a6e3d2366e57374b326f802b40f38c86c9075f3d8976b7819ee571324b1fdb4-filelists.xml.gz
+2026-09-14T17:31:20+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/ab7f284bc10de8b71560bdaa51bb79d443c54085315e8efb48f55796dac6f354-comps.xml
+2026-09-14T17:31:21+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/03dfff6f9881ec0a0a17b0d93beba392092a6cc30e7a25de92bcc785b47e2f29-modules.yaml.gz
+2026-09-14T17:31:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a1c590a4-f867-46b0-980f-714a6a89e66e
+2026-09-14T17:31:24+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/d647300fa1691feba7752f0cca33b1fb121daf893833e56d4e2eb14ce17c2ed3-updateinfo.xml.gz
+2026-09-14T17:32:20+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-09-14T17:32:21+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/repomd.xml
+2026-09-14T17:32:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/c54773fdafdfb4813307a48b79b9e6a3ebcab67be1e8b8078a1fe73d51a95856-primary.xml.gz
+2026-09-14T17:32:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/fc1244a5fadf53085212eeb2f47817d0e704a48531de3e674c6a5ad94649d49f-filelists.xml.gz
+2026-09-14T17:32:22+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/a27718cc28ec6d71432e0ef3e6da544b7f9d93f6bb7d0a55aacd592d03144b70-comps.xml
+2026-09-14T17:32:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/913ca650-3ed9-4578-b646-1c553f05124e
+2026-09-14T17:32:23+0200 INFO Downloading: https://cdn.redhat.com/content/dist/layered/rhel9/x86_64/ansible-automation-platform/2.6/os/repodata/6d59abc756d1cf191d008079618555f5164fd24293aa9c8373cfe21f4045cdb7-updateinfo.xml.gz
+2026-09-14T18:44:01+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-09-14T19:56:01+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-11-26T20:59:00+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-11-26T20:59:07+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-11-26T20:59:08+0200 INFO Error during transfer: Status code: 403 for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml (IP: 23.40.244.92)
+2026-11-26T20:59:08+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-11-26T20:59:08+0200 INFO Error during transfer: Status code: 403 for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml (IP: 23.40.244.92)
+2026-11-26T20:59:08+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-11-26T20:59:08+0200 INFO Error during transfer: Status code: 403 for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml (IP: 23.40.244.92)
+2026-11-26T20:59:08+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-11-26T20:59:08+0200 INFO Error during transfer: Status code: 403 for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml (IP: 23.40.244.92)
+2026-11-26T20:59:08+0200 INFO Error while downloading: Cannot download repodata/repomd.xml: All mirrors were tried
+2026-11-26T21:00:17+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-11-26T21:00:44+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-11-28T19:31:44+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-11-28T19:32:14+0200 INFO Downloading: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml
+2026-11-28T19:32:26+0200 INFO Error during transfer: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-11-28T19:32:26+0200 INFO Error while downloading: Curl error (6): Couldn't resolve host name for https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/repodata/repomd.xml [Could not resolve host: cdn.redhat.com]
+2026-12-03T20:23:52+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-12-03T20:25:36+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-12-03T20:27:22+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-12-05T19:52:26+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-12-05T20:01:57+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-12-07T19:17:50+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-12-07T20:15:45+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-12-07T20:33:50+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-12-07T21:38:50+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-12-09T19:42:42+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)
+2026-12-09T20:09:37+0200 INFO Librepo version: 1.14.2 with CURL_GLOBAL_ACK_EINTR support (libcurl/7.76.1 OpenSSL/3.0.1 zlib/1.2.11 brotli/1.0.9 libidn2/2.3.0 libpsl/0.21.1 (+libidn2/2.3.0) libssh/0.9.6/openssl/zlib nghttp2/1.43.0)

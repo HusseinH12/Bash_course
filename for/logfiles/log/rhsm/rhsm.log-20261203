@@ -1,0 +1,134 @@
+2026-11-26 20:54:53,395 [INFO] rhsm-service:2548:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-26 20:54:53,398 [INFO] rhsm-service:2548:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-26 20:54:53,414 [INFO] rhsm-service:2548:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-26 20:54:53,415 [INFO] rhsm-service:2548:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-26 20:54:54,065 [ERROR] rhsm-service:2548:MainThread @cache.py:239 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-11-26 20:54:54,066 [WARNING] rhsm-service:2548:MainThread @cache.py:245 - Unable to reach server, using cached status.
+2026-11-26 20:54:54,070 [WARNING] rhsm-service:2548:MainThread @cert_sorter.py:196 - Installed product 480 not present in response from server.
+2026-11-26 20:54:54,070 [WARNING] rhsm-service:2548:MainThread @cert_sorter.py:196 - Installed product 479 not present in response from server.
+2026-11-26 20:54:54,773 [ERROR] rhsm-service:2548:MainThread @cache.py:239 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-11-26 20:54:54,774 [WARNING] rhsm-service:2548:MainThread @cache.py:245 - Unable to reach server, using cached status.
+2026-11-26 20:54:54,783 [INFO] rhsm-service:2548:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-26 20:54:54,784 [INFO] rhsm-service:2548:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-26 20:54:54,787 [INFO] rhsm-service:2548:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-26 20:54:54,788 [INFO] rhsm-service:2548:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-26 20:54:55,287 [ERROR] rhsm-service:2548:MainThread @cache.py:239 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-11-26 20:54:55,289 [ERROR] rhsm-service:2548:MainThread @cache.py:242 - Server unreachable, registered, but no cache exists.
+2026-11-26 20:54:55,304 [INFO] rhsm-service:2548:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-26 20:54:55,305 [INFO] rhsm-service:2548:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-26 20:59:23,915 [ERROR] subscription-manager:2980:MainThread @cache.py:239 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-11-26 20:59:23,916 [ERROR] subscription-manager:2980:MainThread @cache.py:242 - Server unreachable, registered, but no cache exists.
+2026-11-26 20:59:24,371 [ERROR] subscription-manager:2980:MainThread @cache.py:239 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-11-26 20:59:24,372 [ERROR] subscription-manager:2980:MainThread @cache.py:242 - Server unreachable, registered, but no cache exists.
+2026-11-26 20:59:25,386 [ERROR] subscription-manager:2980:MainThread @status.py:93 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+Traceback (most recent call last):
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/cli_command/status.py", line 91, in _do_command
+    store.sync()
+  File "/usr/lib64/python3.9/site-packages/syspurpose/files.py", line 302, in sync
+    remote_contents = self.get_remote_contents()
+  File "/usr/lib64/python3.9/site-packages/syspurpose/files.py", line 372, in get_remote_contents
+    consumer = self.uep.getConsumer(self.consumer_uuid)
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 1330, in getConsumer
+    return self.conn.request_get(method)
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 929, in request_get
+    return self._request("GET", method, headers=headers, cert_key_pairs=cert_key_pairs)
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 961, in _request
+    result = super(Restlib, self)._request(request_type, method,
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 814, in _request
+    self.validateResponse(result, request_type, handler)
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 856, in validateResponse
+    raise GoneException(response['status'],
+rhsm.connection.GoneException: HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-11-26 20:59:25,915 [ERROR] subscription-manager:2980:MainThread @cache.py:239 - HTTP error (410 - Gone): Unit 1b16857e-6153-48b1-90d9-72f6be6fb215 has been deleted
+2026-11-26 20:59:25,915 [WARNING] subscription-manager:2980:MainThread @cache.py:245 - Unable to reach server, using cached status.
+2026-11-28 19:25:49,804 [INFO] rhsm-service:2587:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-28 19:25:49,808 [INFO] rhsm-service:2587:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-28 19:25:49,816 [INFO] rhsm-service:2587:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-28 19:25:49,817 [INFO] rhsm-service:2587:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-28 19:26:02,235 [ERROR] rhsm-service:2587:MainThread @cache.py:239 - [Errno -2] Name or service not known
+2026-11-28 19:26:02,236 [ERROR] rhsm-service:2587:MainThread @cache.py:242 - Server unreachable, registered, but no cache exists.
+2026-11-28 19:26:14,521 [ERROR] rhsm-service:2587:MainThread @cache.py:239 - [Errno -2] Name or service not known
+2026-11-28 19:26:14,522 [WARNING] rhsm-service:2587:MainThread @cache.py:245 - Unable to reach server, using cached status.
+2026-11-28 19:26:14,585 [INFO] rhsm-service:2587:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-28 19:26:14,586 [INFO] rhsm-service:2587:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-28 19:26:14,610 [INFO] rhsm-service:2587:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-28 19:26:14,610 [INFO] rhsm-service:2587:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-28 19:26:26,809 [ERROR] rhsm-service:2587:MainThread @cache.py:239 - [Errno -2] Name or service not known
+2026-11-28 19:26:26,810 [ERROR] rhsm-service:2587:MainThread @cache.py:242 - Server unreachable, registered, but no cache exists.
+2026-11-28 19:26:26,815 [INFO] rhsm-service:2587:MainThread @i18n.py:165 - Could not import locale for C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-28 19:26:26,815 [INFO] rhsm-service:2587:MainThread @i18n.py:135 - Could not import locale either for C.UTF-8_C.UTF-8: [Errno 2] No translation file found for domain: 'rhsm'
+2026-11-28 19:31:57,307 [ERROR] dnf:3056:MainThread @repolib.py:354 - [Errno -2] Name or service not known
+Traceback (most recent call last):
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/repolib.py", line 351, in __init__
+    self.override_supported = 'content_overrides' in get_supported_resources(uep=None, identity=self.identity)
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/utils.py", line 207, in get_supported_resources
+    return cache.read_data(uep, identity)
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/cache.py", line 905, in read_data
+    current_data = self._sync_with_server(uep=uep, consumer_uuid=identity.uuid)
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/cache.py", line 1052, in _sync_with_server
+    return uep.get_supported_resources()
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 1022, in get_supported_resources
+    self._load_supported_resources()
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 1010, in _load_supported_resources
+    resources_list = self.conn.request_get("/")
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 929, in request_get
+    return self._request("GET", method, headers=headers, cert_key_pairs=cert_key_pairs)
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 961, in _request
+    result = super(Restlib, self)._request(request_type, method,
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 745, in _request
+    conn.request(request_type, handler, body=body, headers=final_headers)
+  File "/usr/lib64/python3.9/http/client.py", line 1285, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/usr/lib64/python3.9/http/client.py", line 1331, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/usr/lib64/python3.9/http/client.py", line 1280, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib64/python3.9/http/client.py", line 1040, in _send_output
+    self.send(msg)
+  File "/usr/lib64/python3.9/http/client.py", line 980, in send
+    self.connect()
+  File "/usr/lib64/python3.9/http/client.py", line 1447, in connect
+    super().connect()
+  File "/usr/lib64/python3.9/http/client.py", line 946, in connect
+    self.sock = self._create_connection(
+  File "/usr/lib64/python3.9/socket.py", line 823, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+  File "/usr/lib64/python3.9/socket.py", line 954, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -2] Name or service not known
+2026-11-28 20:15:18,843 [ERROR] rhsmcertd-worker:3372:MainThread @rhsmcertd_worker.py:274 - Error while updating certificates using daemon
+2026-11-28 20:15:18,844 [ERROR] rhsmcertd-worker:3372:MainThread @rhsmcertd_worker.py:276 - [Errno -2] Name or service not known
+Traceback (most recent call last):
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/scripts/rhsmcertd_worker.py", line 265, in main
+    _main(options, log)
+  File "/usr/lib64/python3.9/site-packages/subscription_manager/scripts/rhsmcertd_worker.py", line 200, in _main
+    cp.supports_resource(None)  # pre-load supported resources; serves as a way of failing before locking the repos
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 1033, in supports_resource
+    self._load_supported_resources()
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 1010, in _load_supported_resources
+    resources_list = self.conn.request_get("/")
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 929, in request_get
+    return self._request("GET", method, headers=headers, cert_key_pairs=cert_key_pairs)
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 961, in _request
+    result = super(Restlib, self)._request(request_type, method,
+  File "/usr/lib64/python3.9/site-packages/rhsm/connection.py", line 745, in _request
+    conn.request(request_type, handler, body=body, headers=final_headers)
+  File "/usr/lib64/python3.9/http/client.py", line 1285, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/usr/lib64/python3.9/http/client.py", line 1331, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/usr/lib64/python3.9/http/client.py", line 1280, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib64/python3.9/http/client.py", line 1040, in _send_output
+    self.send(msg)
+  File "/usr/lib64/python3.9/http/client.py", line 980, in send
+    self.connect()
+  File "/usr/lib64/python3.9/http/client.py", line 1447, in connect
+    super().connect()
+  File "/usr/lib64/python3.9/http/client.py", line 946, in connect
+    self.sock = self._create_connection(
+  File "/usr/lib64/python3.9/socket.py", line 823, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+  File "/usr/lib64/python3.9/socket.py", line 954, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -2] Name or service not known

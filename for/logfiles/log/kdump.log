@@ -1,0 +1,132 @@
++ 2026-06-11 17:52:31 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-06-11 17:52:31 /usr/bin/kdumpctl@677: ret=0
++ 2026-06-11 17:52:31 /usr/bin/kdumpctl@678: set +x
++ 2026-06-13 14:55:58 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-06-13 14:55:59 /usr/bin/kdumpctl@677: ret=0
++ 2026-06-13 14:55:59 /usr/bin/kdumpctl@678: set +x
++ 2026-06-20 16:21:34 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-06-20 16:21:38 /usr/bin/kdumpctl@677: ret=0
++ 2026-06-20 16:21:38 /usr/bin/kdumpctl@678: set +x
++ 2026-08-10 21:10:47 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-08-10 21:10:53 /usr/bin/kdumpctl@677: ret=0
++ 2026-08-10 21:10:53 /usr/bin/kdumpctl@678: set +x
++ 2026-08-12 18:08:38 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-08-12 18:08:43 /usr/bin/kdumpctl@677: ret=0
++ 2026-08-12 18:08:43 /usr/bin/kdumpctl@678: set +x
++ 2026-08-17 16:56:10 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-08-17 16:56:17 /usr/bin/kdumpctl@677: ret=0
++ 2026-08-17 16:56:17 /usr/bin/kdumpctl@678: set +x
++ 2026-08-19 17:55:37 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-08-19 17:55:40 /usr/bin/kdumpctl@677: ret=0
++ 2026-08-19 17:55:40 /usr/bin/kdumpctl@678: set +x
++ 2026-08-24 17:37:49 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-08-24 17:37:53 /usr/bin/kdumpctl@677: ret=0
++ 2026-08-24 17:37:53 /usr/bin/kdumpctl@678: set +x
++ 2026-08-26 18:09:34 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-08-26 18:09:38 /usr/bin/kdumpctl@677: ret=0
++ 2026-08-26 18:09:38 /usr/bin/kdumpctl@678: set +x
++ 2026-08-31 16:59:03 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-08-31 16:59:07 /usr/bin/kdumpctl@677: ret=0
++ 2026-08-31 16:59:07 /usr/bin/kdumpctl@678: set +x
++ 2026-09-02 18:26:00 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-09-02 18:26:05 /usr/bin/kdumpctl@677: ret=0
++ 2026-09-02 18:26:05 /usr/bin/kdumpctl@678: set +x
++ 2026-09-02 22:08:37 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-09-02 22:08:40 /usr/bin/kdumpctl@677: ret=0
++ 2026-09-02 22:08:40 /usr/bin/kdumpctl@678: set +x
++ 2026-09-11 16:15:19 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-09-11 16:15:23 /usr/bin/kdumpctl@677: ret=0
++ 2026-09-11 16:15:23 /usr/bin/kdumpctl@678: set +x
++ 2026-09-14 17:05:59 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-09-14 17:06:00 /usr/bin/kdumpctl@677: ret=0
++ 2026-09-14 17:06:00 /usr/bin/kdumpctl@678: set +x
++ 2026-11-12 18:16:23 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-11-12 18:16:28 /usr/bin/kdumpctl@677: ret=0
++ 2026-11-12 18:16:28 /usr/bin/kdumpctl@678: set +x
++ 2026-11-21 21:08:48 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-11-21 21:08:53 /usr/bin/kdumpctl@677: ret=0
++ 2026-11-21 21:08:53 /usr/bin/kdumpctl@678: set +x
++ 2026-11-26 20:54:23 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-11-26 20:54:26 /usr/bin/kdumpctl@677: ret=0
++ 2026-11-26 20:54:26 /usr/bin/kdumpctl@678: set +x
++ 2026-11-28 19:03:41 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-11-28 19:03:47 /usr/bin/kdumpctl@677: ret=0
++ 2026-11-28 19:03:47 /usr/bin/kdumpctl@678: set +x
++ 2026-12-03 19:18:57 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-12-03 19:19:00 /usr/bin/kdumpctl@677: ret=0
++ 2026-12-03 19:19:00 /usr/bin/kdumpctl@678: set +x
++ 2026-12-05 19:27:26 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-12-05 19:27:31 /usr/bin/kdumpctl@677: ret=0
++ 2026-12-05 19:27:31 /usr/bin/kdumpctl@678: set +x
++ 2026-12-07 18:29:35 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-12-07 18:29:40 /usr/bin/kdumpctl@677: ret=0
++ 2026-12-07 18:29:40 /usr/bin/kdumpctl@678: set +x
++ 2026-12-09 19:00:40 /usr/bin/kdumpctl@673: /sbin/kexec -s -d -p '--command-line=BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 ro resume=/dev/mapper/rhel-swap rhgb irqpoll nr_cpus=1 reset_devices cgroup_disable=memory mce=off numa=off udev.children-max=2 panic=10 acpi_no_memhotplug transparent_hugepage=never nokaslr hest_disable novmcoredd cma=0 hugetlb_cma=0 disable_cpu_apicid=0' --initrd=/boot/initramfs-5.14.0-70.13.1.el9_0.x86_64kdump.img /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64
+Try gzip decompression.
+Try LZMA decompression.
+lzma_decompress_file: read on /boot/vmlinuz-5.14.0-70.13.1.el9_0.x86_64 of 65536 bytes failed
++ 2026-12-09 19:00:43 /usr/bin/kdumpctl@677: ret=0
++ 2026-12-09 19:00:43 /usr/bin/kdumpctl@678: set +x

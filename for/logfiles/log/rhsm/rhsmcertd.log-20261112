@@ -1,0 +1,13 @@
+Fri Sep 11 16:15:12 2026 [INFO] Starting rhsmcertd...
+Fri Sep 11 16:15:12 2026 [INFO] Auto-attach interval: 1440.0 minutes [86400 seconds]
+Fri Sep 11 16:15:12 2026 [INFO] Cert check interval: 240.0 minutes [14400 seconds]
+Fri Sep 11 16:15:12 2026 [INFO] Waiting 2.0 minutes plus 57331 splay seconds [57451 seconds total] before performing first auto-attach.
+Fri Sep 11 16:15:12 2026 [INFO] Waiting 2.0 minutes plus 11510 splay seconds [11630 seconds total] before performing first cert check.
+Fri Sep 11 18:35:09 2026 [INFO] rhsmcertd is shutting down...
+Mon Sep 14 17:05:56 2026 [INFO] Starting rhsmcertd...
+Mon Sep 14 17:05:56 2026 [INFO] Auto-attach interval: 1440.0 minutes [86400 seconds]
+Mon Sep 14 17:05:56 2026 [INFO] Cert check interval: 240.0 minutes [14400 seconds]
+Mon Sep 14 17:05:56 2026 [INFO] Waiting 2.0 minutes plus 18534 splay seconds [18654 seconds total] before performing first auto-attach.
+Mon Sep 14 17:05:56 2026 [INFO] Waiting 2.0 minutes plus 8203 splay seconds [8323 seconds total] before performing first cert check.
+Mon Sep 14 19:24:50 2026 [INFO] (Cert Check) Certificates updated.
+Mon Sep 14 20:18:01 2026 [INFO] rhsmcertd is shutting down...
